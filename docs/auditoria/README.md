@@ -22,32 +22,22 @@ Nesta pasta está o resumo de cada sessão. A descrição completa de cada falha
 | 05/11/2026 | [`2026-11-05-admin.md`](2026-11-05-admin.md) | Área de administração completa (clubes, IA, planos, faturação, Stripe, auditoria, tickets) | 43 | 7 | 17 | 19 |
 | 06/11/2026 | [`2026-11-06-jogador.md`](2026-11-06-jogador.md) | Permissões do perfil Jogador | 2 (+1 melhoria) | 0 | 2 | 0 |
 | 19/11/2026 | [`2026-11-19-dirigente.md`](2026-11-19-dirigente.md) | Re-teste das falhas de 13/10 antes do registo no Notion (Dirigente) | 1 | 0 | 0 | 1 |
-| **Total** | | | **117** | **17** | **44** | **56** |
+| 22/11/2026 | [`2026-11-22-revisao-fichas.md`](2026-11-22-revisao-fichas.md) | Revisão das fichas de todas as falhas no Notion | 3 | 0 | 0 | 3 |
+| 27–29/11/2026 | [`2026-11-27-correcoes-lovable.md`](2026-11-27-correcoes-lovable.md) | Falhas detetadas pelo Lovable durante as correções e nos testes às correções | 42 | 2 | 19 | 21 |
+| **Total** | | | **162** | **19** | **63** | **80** |
 
 Uma falha aparece em duas sessões (subscrição cancelada que continua a indicar renovação: 13/10 n.º 3 e 05/11 n.º 16). Sem a repetição:
 
 | | Total | Alta | Média | Baixa |
 |---|---|---|---|---|
-| **Falhas únicas** | **116** | **17** | **43** | **56** |
+| **Falhas únicas** | **161** | **19** | **62** | **80** |
 | Melhorias propostas | 3 | – | – | – |
 
 ### Por tipo (falhas únicas)
 
 | Bug | Usabilidade | Segurança |
 |---|---|---|
-| 64 | 43 | 9 |
-
-## Falhas registadas depois das sessões de testes
-
-A partir de 22/11, a lista de falhas continuou a crescer fora das sessões de testes:
-
-| Origem | Falhas |
-|---|---|
-| Sessões de testes (tabela acima) | 116 |
-| Revisão das fichas no Notion (22/11) | 3 |
-| Detetadas pelo Lovable durante as correções (27–29/11) | 40 |
-| Registadas nos testes às correções (27/11) | 2 |
-| **Total** | **161** |
+| 91 | 57 | 13 |
 
 ## Estado das correções (29/11/2026)
 
