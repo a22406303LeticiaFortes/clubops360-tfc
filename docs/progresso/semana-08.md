@@ -1,7 +1,7 @@
 # Semana 8 – 23/11 a 29/11/2026
 
 ## Feito
-- Início da correção das falhas da auditoria no Lovable: 51 falhas corrigidas e 1 em curso – ver docs/auditoria/2026-11-correcoes.md
+- Início da correção das falhas da auditoria no Lovable: 51 falhas corrigidas e 1 em curso – ver docs/correcoes/semana-08.md
 - Em cada correção, o Lovable foi instruído a listar os ecrãs com o mesmo problema sem os corrigir; as falhas novas foram verificadas no Notion e registadas (40 falhas novas, 6 já corrigidas)
 - Teste das falhas novas e registo das evidências no Notion; revisão das descrições de 7 falhas e registo de 2 falhas novas
 - Testes às falhas corrigidas, com o registo da prompt, da resposta do Lovable e do teste na ficha de cada falha
