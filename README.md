@@ -51,5 +51,5 @@ Lovable · Supabase · PostgreSQL · Stripe · IA
 
 ## Ferramentas de gestão
 
-- **Trello:** épicos, features, user stories, planeamento e registo de atividades
+- **Trello:** épicos, features, user stories e planeamento
 - **Notion:** auditoria de falhas (registo completo, com evidências) e registo semanal de atividades
