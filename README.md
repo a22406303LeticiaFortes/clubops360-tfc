@@ -21,6 +21,7 @@ O objetivo deste TFC é **estabilizar e fazer crescer a plataforma**, para que c
 | `docs/progresso/` | Relatórios de progresso semanais |
 | `docs/reunioes/` | Notas das reuniões com o orientador (data, temas, decisões, próximos passos) |
 | `docs/auditoria/` | Sessões de testes à plataforma e resumo das falhas encontradas |
+| `docs/correcoes/` | Correções das falhas no Lovable, por semana |
 | `docs/benchmarking/` | Análise da concorrência (inicial e final) |
 | `docs/requisitos/` | Épicos, features, user stories com critérios de aceitação e matriz de rastreio |
 | `docs/arquitetura/` | Modelo de dados, diagramas de arquitetura e mockups |
