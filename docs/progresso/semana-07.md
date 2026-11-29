@@ -6,8 +6,7 @@
 - Duas falhas de 13/10 deixaram de contar por não se reproduzirem, e a falha dos exercícios foi reclassificada
 - Verificação completa do Notion, do Trello e do repositório: 116 falhas e 3 melhorias, ligadas a 109 user stories e 4 user stories técnicas
 - Atualização do Trello e do repositório (auditorias, matriz de rastreio, user stories e totais)
-- - Apresentação de 5 minutos do TFC (7 slides) – ver docs/apresentacoes/ClubOps360_Apresentacao_TFC.pptx   
-
+- Apresentação de 5 minutos do TFC (7 slides) – ver docs/apresentacoes/ClubOps360_Apresentacao_TFC.pdf
 
 ## Dificuldades
 - A importação de jogadores com "Todas as equipas" selecionado ficou por testar, por não haver um ficheiro só com jogadores de teste
