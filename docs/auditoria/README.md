@@ -37,6 +37,29 @@ Uma falha aparece em duas sessões (subscrição cancelada que continua a indica
 |---|---|---|
 | 64 | 43 | 9 |
 
+## Falhas registadas depois das sessões de testes
+
+A partir de 22/11, a lista de falhas continuou a crescer fora das sessões de testes:
+
+| Origem | Falhas |
+|---|---|
+| Sessões de testes (tabela acima) | 116 |
+| Revisão das fichas no Notion (22/11) | 3 |
+| Detetadas pelo Lovable durante as correções (27–29/11) | 40 |
+| Registadas nos testes às correções (27/11) | 2 |
+| **Total** | **161** |
+
+## Estado das correções (29/11/2026)
+
+As correções são feitas no Lovable, uma falha de cada vez. O detalhe de cada semana está em [`docs/correcoes/`](../correcoes/).
+
+| Estado | Total | Alta | Média | Baixa |
+|---|---|---|---|---|
+| Resolvido | **52** | 17 | 31 | 4 |
+| Em curso | 1 | 0 | 1 | 0 |
+| Por analisar | 108 | 2 | 30 | 76 |
+| **Total** | **161** | **19** | **62** | **80** |
+
 ## Padrões encontrados
 - **Falta de validação de dados** – formulários aceitam emails, datas, valores e quantidades impossíveis (incluindo faturas e pagamentos)
 - **Mensagens enganadoras** – mensagens de sucesso quando nada foi guardado e erros técnicos em inglês mostrados ao utilizador
