@@ -8,10 +8,11 @@
 - Nova coluna "Ficha completa" na Auditoria e revisão das fichas de todas as falhas
 - Melhoria da apresentação do TFC (v2, 11 slides) – ver docs/apresentacoes/ClubOps360_Apresentacao_TFC_v2.pdf
 - Continuação do relatório da 1.ª entrega intercalar
+- Atualização dos diagramas ERD (modelo de dados) para o capítulo de arquitetura do relatório – ver docs/arquitetura/
 
 ## Quem fez o quê
 - Letícia: correção das falhas no Lovable; registo das falhas novas detetadas pelo Lovable; testes às falhas corrigidas; apresentação (v2); relatório
-- Daniel: teste das falhas novas e registo de evidências; revisão de descrições; registo de 2 falhas novas; testes às falhas corrigidas; relatório
+- Daniel: teste das falhas novas e registo de evidências; revisão de descrições; registo de 2 falhas novas; testes às falhas corrigidas; diagramas ERD; relatório
 
 ## Dificuldades
 - Foram detetadas 40 falhas novas durante as correções, o que aumentou o número de falhas a corrigir
@@ -22,4 +23,3 @@
 - Corrigir as falhas novas de gravidade média
 - Juntar evidências às falhas corrigidas que ainda não as têm
 - Enviar o relatório da 1.ª entrega ao orientador até 06/12
-
