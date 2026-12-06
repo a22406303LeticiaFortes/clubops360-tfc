@@ -6,7 +6,7 @@ Liga cada falha da auditoria (e cada requisito de outras fontes) à user story q
 
 | | Total |
 |---|---|
-| Falhas da auditoria ligadas a user stories | 116 (17 Alta · 43 Média · 56 Baixa) |
+| Falhas da auditoria ligadas a user stories | 161 (19 Alta · 62 Média · 80 Baixa) |
 | Melhorias propostas | 3 |
 | Requisitos de outras fontes (enunciado, concorrência, decisões do grupo) | ver secção 2 |
 | Falhas sem user story | 0 |
@@ -15,6 +15,8 @@ Liga cada falha da auditoria (e cada requisito de outras fontes) à user story q
 Notas:
 - Uma falha pode dar origem a mais do que uma user story, e uma user story pode resolver várias falhas.
 - *(13/10)* – falha encontrada nos testes de 13/10/2026.
+- *(22/11)* – falha encontrada na revisão das fichas de 22/11/2026.
+- *(correções)* – falha detetada durante as correções no Lovable (27 a 29/11/2026), registada e testada no Notion.
 - A user story técnica **E8TU1** (validação na interface e na base de dados) cobre de forma transversal todas as falhas de validação de dados (ex.: n.º 1, 2, 11, 13, 35, 41, 48, 52, 54–57, 81, 82 e 89).
 - A descrição completa de cada falha (passos, evidências, o que devia acontecer) está no Notion ("Auditoria – Falhas") e em `docs/auditoria/`.
 
@@ -60,6 +62,14 @@ Notas:
 | 32 | "Entrar" na página de um clube não propõe adesão a quem não é membro *(melhoria)* | Baixa | E1F6U5 |
 | 33 | Utilizador sem clube aprovado só tem acesso ao ecrã de espera *(melhoria)* | Baixa | E1F6U6 |
 | 34 | Pedido de adesão não pede modalidade nem escalão *(melhoria)* | Média | E1F6U7 |
+| 121 | Cor primária do clube aceita um valor inválido *(22/11)* | Baixa | E1F1U1, E8TU1 |
+| 126 | Outras consultas com relação ambígua entre equipas e modalidades (listas de equipas vazias e Calendário sem treinos) *(correções)* | Média | E1F3U1 |
+| 141 | Convites aparecem como enviados, mas o email não é enviado *(correções)* | Média | E1F5U2, E6F1U1 |
+| 142 | Editar os papéis do criador do clube em Membros da Equipa não mostra que está protegido *(correções)* | Baixa | E1F4U3 |
+| 148 | Épocas, Clube e configuração inicial não avisam junto ao campo sobre datas da época inválidas ou nome de clube repetido *(correções)* | Baixa | E1F1U2, E1F2U1 |
+| 159 | Não é possível voltar a adicionar à equipa um membro que saiu, e aparece um erro técnico *(correções)* | Média | E1F3U1, E8TU2 |
+| 161 | Pesquisa de utilizador em "Adicionar Membro à Equipa" só mostra o nome, sem forma de distinguir pessoas com o mesmo nome *(correções)* | Média | E1F4U7 |
+| 162 | Pesquisa de utilizador em "Atribuir Role" só mostra o nome, sem forma de distinguir pessoas com o mesmo nome *(correções)* | Média | E1F4U7 |
 
 ### E2 – Atletas e Plantel
 
@@ -73,6 +83,14 @@ Notas:
 | 40 | Importação de jogadores sem modelo de ficheiro | Baixa | E2F1U4 |
 | 41 | Consentimento parental aceita email inválido | Média | E2F3U1, E2F3U2 |
 | 42 | Consentimento parental "Válido" com email inválido *(13/10)* | Média | E2F3U2 |
+| 122 | "Importar Jogadores" abre com "Todas as equipas", apesar do aviso para escolher uma equipa *(22/11)* | Baixa | E2F1U6 |
+| 128 | Importação de jogadores aceita alturas impossíveis *(correções)* | Baixa | E2F1U1, E2F1U6 |
+| 136 | Importar Jogadores não avisa quando o email já é de um jogador do clube ou de alguém que não é membro *(correções)* | Baixa | E2F1U6 |
+| 137 | Associar conta a um jogador sem conta não liga a ficha à conta, mesmo depois de o convite ser aceite *(correções)* | Média | E2F1U2 |
+| 138 | Adicionar um membro à equipa com a função jogador não cria a ficha de jogador *(correções)* | Média | E2F1U2 |
+| 150 | Editar membro e Perfil não validam a data de nascimento nem os dados físicos como a ficha do jogador *(correções)* | Baixa | E2F1U1, E8TU1 |
+| 158 | Dashboard do Jogador sem equipa na época mostra cartões vazios e ignora inscrições com data de saída futura *(correções)* | Baixa | E2F1U5 |
+| 160 | Importar membros da equipa ignora sem aviso quem já saiu da equipa *(correções)* | Baixa | E2F1U6 |
 
 ### E3 – Treinos
 
@@ -96,6 +114,13 @@ Notas:
 | 58 | Gestão de slots de disponibilidade pouco prática | Baixa | E3F4U3 |
 | 59 | Presenças mostram o jogador como "Sem nome" e não podem ser guardadas | Alta | E3F5U1 |
 | 60 | Botões de presenças incoerentes *(13/10)* | Baixa | E3F5U2 |
+| 127 | Plano de Treino, importação de jogos e reservas gravam a hora sem fuso horário (+1 hora na hora de verão) *(correções)* | Alta | E3F3U1 |
+| 129 | Aviso de disponibilidade do local em Novo Jogo usa a hora sem fuso horário *(correções)* | Baixa | E3F3U1, E3F4U1 |
+| 130 | Microciclo do Plano de Treino aceita números negativos *(correções)* | Baixa | E3F2U5 |
+| 131 | Jogadores sem conta aparecem como "Sem nome" ou não aparecem na Convocatória, na Assiduidade e nos Membros da Equipa *(correções)* | Média | E3F5U1, E2F1U2 |
+| 132 | Treinos, Plano de Treino e Calendário não validam a hora de fim e mostram um erro técnico *(correções)* | Baixa | E3F3U3, E8TU2 |
+| 153 | Slots de disponibilidade aceitam hora de fim anterior ou igual à hora de início *(correções)* | Baixa | E3F4U1 |
+| 154 | Novo Treino, Novo Jogo e criação rápida no Calendário deixam gravar fora da disponibilidade do espaço *(correções)* | Média | E3F4U1 |
 
 ### E4 – Jogos e Competições
 
@@ -124,7 +149,7 @@ Notas:
 | 71 | Secções de pagamento duplicadas | Baixa | E7F3U1 |
 | 72 | Plano Free com renovação e cancelamento | Baixa | E7F3U2 |
 | 73 | Ferramenta interna de testes de notificações visível ao dirigente | Baixa | E7F3U2 |
-| 74 | Botão "Confirmar" da janela de subscrição não tem efeito | Baixa | E7F3U2 |
+| 74 | Mudança de plano só aparece depois de atualizar a página | Baixa | E7F3U2 |
 | 75 | Subscrição cancelada continua a indicar "Próxima renovação" | Média | E7F3U3 |
 | 76 | Impossível mudar para o plano Free *(13/10)* | Média | E7F3U3 |
 | 77 | Histórico da subscrição vazio *(13/10)* | Baixa | E7F3U4 |
@@ -159,6 +184,21 @@ Notas:
 | 106 | Erro técnico mostrado ao utilizador | Baixa | E7F10U1, E8TU2 |
 | 107 | Exportar PDF do manual gera documento em branco | Média | E7F10U2 |
 | 108 | Páginas internas do manual visíveis ao público | Média | E7TU1 |
+| 124 | Utilizador desativado em "Utilizadores Clubes" continua a conseguir fazer login *(correções)* | Alta | E7F7U1 |
+| 125 | Ecrã "Pagar fatura pendente" do clube não valida o valor nem sugere o valor em dívida *(correções)* | Média | E7F5U2 |
+| 133 | Planos aceitam preços e limites negativos *(correções)* | Média | E7F2U5 |
+| 135 | Mudar de plano e enviar convites não verificam os limites do plano *(correções)* | Média | E7F2U2 |
+| 139 | Menu lateral mostra opções de gestão com base nos papéis noutro clube e não no clube selecionado *(correções)* | Média | E7F7U3 |
+| 140 | Locais, Regras de Calendários e Scouting abrem para qualquer membro através do link direto *(correções)* | Média | E7F7U3 |
+| 143 | Históricos de auditoria do jogo, dos documentos legais e da subscrição não mostram o autor corretamente *(correções)* | Baixa | E7F8U2 |
+| 144 | Novidades do manual anunciam uma ferramenta interna ao público *(correções)* | Baixa | E7TU1 |
+| 145 | PDF do manual corta imagens entre páginas e a numeração não bate certo *(correções)* | Baixa | E7F10U2 |
+| 146 | Nova fatura pode ser criada já como "Paga" sem nenhum pagamento *(correções)* | Média | E7F5U3 |
+| 147 | Registar um pagamento parcial no clube tenta marcar a fatura como "Paga" *(correções)* | Média | E7F5U2 |
+| 151 | Ecrã de regresso do checkout continua a mostrar "Próxima renovação" numa subscrição cancelada, com textos só em português *(correções)* | Baixa | E7F3U3, E8F3U1 |
+| 155 | Gestão da Plataforma, Ficha de Atleta e pesquisa global continuam acessíveis a quem não tem permissão *(correções)* | Média | E7F7U3 |
+| 156 | Jogador deixou de ter acesso à sua ficha de jogador *(correções)* | Média | E7F7U3 |
+| 163 | Campo "Ordem" dos planos aceita números negativos *(correções)* | Baixa | E7F2U5 |
 
 ### E8 – Qualidade e Fiabilidade da Plataforma
 
@@ -175,6 +215,13 @@ Notas:
 | 117 | Texto em inglês na ficha do jogador *(13/10)* | Baixa | E8F3U1 |
 | 118 | Listas não atualizam após alterações, só depois de atualizar a página | Baixa | E8F5U1 |
 | 119 | Após mudar de clube, a página de Épocas mostra dados do clube anterior até atualizar | Média | E8F5U1 |
+| 120 | Estados e valores aparecem em inglês nas Subscrições e em Plano & Pagamentos *(22/11)* | Baixa | E8F3U1 |
+| 123 | Altura fora do limite no Scouting dá um erro técnico em vez de uma mensagem clara *(correções)* | Baixa | E8TU1, E8TU2 |
+| 134 | Ecrãs de faturação da plataforma não são traduzidos quando se muda de idioma *(correções)* | Baixa | E8F3U1 |
+| 149 | Outros separadores da Administração e as Regras de Calendários podem mostrar dados do clube anterior depois de mudar de clube *(correções)* | Média | E8F5U1 |
+| 152 | Plano & Pagamentos mostra erro da aplicação ao carregar os cartões do Stripe em modo protótipo *(correções)* | Baixa | E8TU2, E8TU3 |
+| 157 | Pedidos de Adesão mostram os papéis com o código interno, sem tradução *(correções)* | Baixa | E8F3U1 |
+| 164 | Remover papéis em massa e eliminar equipa usam a janela do browser com texto fixo em português *(correções)* | Baixa | E8F3U1, E1F4U5 |
 
 ---
 
