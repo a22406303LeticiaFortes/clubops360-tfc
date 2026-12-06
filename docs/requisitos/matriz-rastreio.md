@@ -6,16 +6,18 @@ Liga cada falha da auditoria (e cada requisito de outras fontes) à user story q
 
 | | Total |
 |---|---|
-| Falhas da auditoria ligadas a user stories | 161 (19 Alta · 62 Média · 80 Baixa) |
+| Falhas da auditoria registadas | 161 (19 Alta · 62 Média · 80 Baixa) |
+| Falhas ligadas a user stories | 153 |
 | Melhorias propostas | 3 |
 | Requisitos de outras fontes (enunciado, concorrência, decisões do grupo) | ver secção 2 |
-| Falhas sem user story | 0 |
+| Falhas sem user story (por definir) | 8 |
 | Falhas excluídas por decisão do grupo | 1 (ver secção 3) |
 
 Notas:
 - Uma falha pode dar origem a mais do que uma user story, e uma user story pode resolver várias falhas.
 - *(13/10)* – falha encontrada nos testes de 13/10/2026.
 - *(22/11)* – falha encontrada na revisão das fichas de 22/11/2026.
+- *(por definir)* – falha ainda sem user story associada; a user story será definida pelo grupo.
 - *(correções)* – falha detetada durante as correções no Lovable (27 a 29/11/2026), registada e testada no Notion.
 - A user story técnica **E8TU1** (validação na interface e na base de dados) cobre de forma transversal todas as falhas de validação de dados (ex.: n.º 1, 2, 11, 13, 35, 41, 48, 52, 54–57, 81, 82 e 89).
 - A descrição completa de cada falha (passos, evidências, o que devia acontecer) está no Notion ("Auditoria – Falhas") e em `docs/auditoria/`.
@@ -68,8 +70,8 @@ Notas:
 | 142 | Editar os papéis do criador do clube em Membros da Equipa não mostra que está protegido *(correções)* | Baixa | E1F4U3 |
 | 148 | Épocas, Clube e configuração inicial não avisam junto ao campo sobre datas da época inválidas ou nome de clube repetido *(correções)* | Baixa | E1F1U2, E1F2U1 |
 | 159 | Não é possível voltar a adicionar à equipa um membro que saiu, e aparece um erro técnico *(correções)* | Média | E1F3U1, E8TU2 |
-| 161 | Pesquisa de utilizador em "Adicionar Membro à Equipa" só mostra o nome, sem forma de distinguir pessoas com o mesmo nome *(correções)* | Média | E1F4U7 |
-| 162 | Pesquisa de utilizador em "Atribuir Role" só mostra o nome, sem forma de distinguir pessoas com o mesmo nome *(correções)* | Média | E1F4U7 |
+| 161 | Pesquisa de utilizador em "Adicionar Membro à Equipa" só mostra o nome, sem forma de distinguir pessoas com o mesmo nome *(correções)* | Média | *(por definir)* |
+| 162 | Pesquisa de utilizador em "Atribuir Role" só mostra o nome, sem forma de distinguir pessoas com o mesmo nome *(correções)* | Média | *(por definir)* |
 
 ### E2 – Atletas e Plantel
 
@@ -83,14 +85,14 @@ Notas:
 | 40 | Importação de jogadores sem modelo de ficheiro | Baixa | E2F1U4 |
 | 41 | Consentimento parental aceita email inválido | Média | E2F3U1, E2F3U2 |
 | 42 | Consentimento parental "Válido" com email inválido *(13/10)* | Média | E2F3U2 |
-| 122 | "Importar Jogadores" abre com "Todas as equipas", apesar do aviso para escolher uma equipa *(22/11)* | Baixa | E2F1U6 |
-| 128 | Importação de jogadores aceita alturas impossíveis *(correções)* | Baixa | E2F1U1, E2F1U6 |
-| 136 | Importar Jogadores não avisa quando o email já é de um jogador do clube ou de alguém que não é membro *(correções)* | Baixa | E2F1U6 |
+| 122 | "Importar Jogadores" abre com "Todas as equipas", apesar do aviso para escolher uma equipa *(22/11)* | Baixa | *(por definir)* |
+| 128 | Importação de jogadores aceita alturas impossíveis *(correções)* | Baixa | E2F1U1 |
+| 136 | Importar Jogadores não avisa quando o email já é de um jogador do clube ou de alguém que não é membro *(correções)* | Baixa | *(por definir)* |
 | 137 | Associar conta a um jogador sem conta não liga a ficha à conta, mesmo depois de o convite ser aceite *(correções)* | Média | E2F1U2 |
 | 138 | Adicionar um membro à equipa com a função jogador não cria a ficha de jogador *(correções)* | Média | E2F1U2 |
 | 150 | Editar membro e Perfil não validam a data de nascimento nem os dados físicos como a ficha do jogador *(correções)* | Baixa | E2F1U1, E8TU1 |
-| 158 | Dashboard do Jogador sem equipa na época mostra cartões vazios e ignora inscrições com data de saída futura *(correções)* | Baixa | E2F1U5 |
-| 160 | Importar membros da equipa ignora sem aviso quem já saiu da equipa *(correções)* | Baixa | E2F1U6 |
+| 158 | Dashboard do Jogador sem equipa na época mostra cartões vazios e ignora inscrições com data de saída futura *(correções)* | Baixa | *(por definir)* |
+| 160 | Importar membros da equipa ignora sem aviso quem já saiu da equipa *(correções)* | Baixa | *(por definir)* |
 
 ### E3 – Treinos
 
@@ -186,7 +188,7 @@ Notas:
 | 108 | Páginas internas do manual visíveis ao público | Média | E7TU1 |
 | 124 | Utilizador desativado em "Utilizadores Clubes" continua a conseguir fazer login *(correções)* | Alta | E7F7U1 |
 | 125 | Ecrã "Pagar fatura pendente" do clube não valida o valor nem sugere o valor em dívida *(correções)* | Média | E7F5U2 |
-| 133 | Planos aceitam preços e limites negativos *(correções)* | Média | E7F2U5 |
+| 133 | Planos aceitam preços e limites negativos *(correções)* | Média | *(por definir)* |
 | 135 | Mudar de plano e enviar convites não verificam os limites do plano *(correções)* | Média | E7F2U2 |
 | 139 | Menu lateral mostra opções de gestão com base nos papéis noutro clube e não no clube selecionado *(correções)* | Média | E7F7U3 |
 | 140 | Locais, Regras de Calendários e Scouting abrem para qualquer membro através do link direto *(correções)* | Média | E7F7U3 |
@@ -198,7 +200,7 @@ Notas:
 | 151 | Ecrã de regresso do checkout continua a mostrar "Próxima renovação" numa subscrição cancelada, com textos só em português *(correções)* | Baixa | E7F3U3, E8F3U1 |
 | 155 | Gestão da Plataforma, Ficha de Atleta e pesquisa global continuam acessíveis a quem não tem permissão *(correções)* | Média | E7F7U3 |
 | 156 | Jogador deixou de ter acesso à sua ficha de jogador *(correções)* | Média | E7F7U3 |
-| 163 | Campo "Ordem" dos planos aceita números negativos *(correções)* | Baixa | E7F2U5 |
+| 163 | Campo "Ordem" dos planos aceita números negativos *(correções)* | Baixa | *(por definir)* |
 
 ### E8 – Qualidade e Fiabilidade da Plataforma
 
