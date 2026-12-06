@@ -21,7 +21,7 @@
 | 27/11/2026 | Claude | Apoio na redação das prompts para o Lovable, verificação de falhas duplicadas e redação das fichas das falhas corrigidas e das falhas novas | Letícia |
 | 28/11/2026 | Claude | Apoio na redação das prompts para o Lovable e das fichas das falhas no Notion; atualização do registo semanal | Letícia |
 | 29/11/2026 | Claude | Apoio na redação das prompts para o Lovable; atualização do registo semanal e do relatório de progresso da semana 8 | Letícia |
-
+| 30/11/2026 | Claude | Apoio na revisão do relatório intercalar: verificação de fontes e bibliografia, capítulo 7, referências a figuras e tabelas, glossário e formatação. Conteúdo revisto e validado pela equipa. | Letícia Daniel |
 ## Notas
 - Os testes à plataforma foram feitos manualmente pelos alunos. A IA foi usada para orientar os testes e redigir o registo das falhas.
 - Toda a informação gerada foi revista e validada pelos alunos.
