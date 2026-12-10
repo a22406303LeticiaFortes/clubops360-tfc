@@ -24,12 +24,12 @@ O objetivo deste TFC é **estabilizar e fazer crescer a plataforma**, para que c
 | `docs/correcoes/` | Correções das falhas no Lovable, por semana |
 | `docs/benchmarking/` | Análise da concorrência (inicial e final) |
 | `docs/requisitos/` | Épicos, features, user stories com critérios de aceitação e matriz de rastreio |
-| `docs/arquitetura/` | Modelo de dados, diagramas de arquitetura e mockups |
+| `docs/arquitetura/` | Modelo de dados e diagramas (casos de uso, modelo entidade-relação e diagrama de classes) |
 | `docs/relatorios/` | Relatórios entregues em cada avaliação (PDF) |
 | `docs/uso-ia/` | Registo da utilização de IA generativa |
-| `docs/manual/` | Instruções de instalação e utilização da plataforma |
-| `src/` | Código fonte |
-| `tests/` | Testes automáticos e cenários de teste |
+| `docs/manual/` | Instruções de utilização da plataforma (a acrescentar) |
+| `src/` | Vazia: por decisão do dono do produto, o código da plataforma não é exportado para o repositório (propriedade intelectual) e mantém-se no Lovable |
+| `tests/` | Cenários de teste (a acrescentar com o plano de testes) |
 
 ## Entregas
 
@@ -41,7 +41,7 @@ O objetivo deste TFC é **estabilizar e fazer crescer a plataforma**, para que c
 
 ## Vídeos de demonstração
 
-- 1ª entrega: _(link a adicionar)_
+- 1ª entrega: https://youtu.be/QUOHRElk7lI
 - 2ª entrega: _(link a adicionar)_
 - Entrega final: _(link a adicionar)_
 
