@@ -2,7 +2,7 @@
 
 Ficha do atleta, encarregados de educação, consentimento parental e documentos.
 
-**4 features · 14 user stories**
+**4 features · 15 user stories**
 
 > Falhas marcadas com "(13/10)" foram encontradas nos testes de 13/10/2026.
 
@@ -12,12 +12,13 @@ Ficha do atleta, encarregados de educação, consentimento parental e documentos
 
 ### E2F1U1 – Como dirigente, quero que a ficha do atleta só aceite dados possíveis (altura, peso, data de nascimento), para que as estatísticas do plantel estejam corretas.
 
-**Origem:** Auditoria – Ficha do jogador aceita dados físicos e data de nascimento impossíveis (Média); Altura média apresentada com a unidade errada (Baixa); Estatísticas com idade negativa (Baixa) (13/10)
+**Origem:** Auditoria – Ficha do jogador aceita dados físicos e data de nascimento impossíveis (Média); Altura média apresentada com a unidade errada (Baixa); Estatísticas com idade negativa (Baixa) (13/10); Importação de jogadores aceita alturas impossíveis (Baixa)
 
 **Critérios de aceitação:**
 - Não é possível guardar alturas, pesos ou idades fora de valores realistas
 - Não é possível guardar uma data de nascimento no futuro
 - As estatísticas do plantel (médias de idade, altura e peso) nunca mostram valores negativos ou impossíveis
+- A importação de jogadores aplica as mesmas regras e assinala as linhas com valores impossíveis antes de importar
 
 ### E2F1U2 – Como dirigente, quero adicionar ao plantel um utilizador que já é membro do clube, para que a conta do atleta fique ligada à sua ficha.
 
@@ -37,12 +38,14 @@ Ficha do atleta, encarregados de educação, consentimento parental e documentos
 
 ### E2F1U4 – Como dirigente, quero descarregar um modelo de ficheiro para importar jogadores, para que a importação não falhe por o ficheiro estar no formato errado.
 
-**Origem:** Auditoria – Importação de jogadores sem modelo de ficheiro (Baixa)
+**Origem:** Auditoria – Importação de jogadores sem modelo de ficheiro (Baixa); "Importar Jogadores" abre com "Todas as equipas", apesar do aviso para escolher uma equipa (Baixa); Importar Jogadores não avisa quando o email já é de um jogador do clube ou de alguém que não é membro (Baixa)
 
 **Critérios de aceitação:**
 - Na importação de jogadores existe um botão para descarregar o modelo (Excel/CSV)
 - O modelo tem as colunas que a importação aceita, com um exemplo preenchido
 - Se o ficheiro tiver colunas em falta, a importação indica quais são
+- A equipa de destino é escolhida no próprio ecrã de importação, sem depender do menu lateral
+- Antes de importar, cada linha indica se a pessoa já tem ficha neste clube ou se não é membro do clube
 
 ### E2F1U5 – Como dirigente, quero ligar a ficha de um jogador sem conta à conta de um membro do clube, para que a ficha não fique "Sem conta".
 
@@ -91,7 +94,7 @@ Ficha do atleta, encarregados de educação, consentimento parental e documentos
 
 ### E2F2U5 – Como encarregado, quero atualizar os contactos de emergência do meu educando, para que o clube tenha sempre dados corretos.
 
-**Origem:** Auditoria – Ficha do jogador aceita dados físicos e data de nascimento impossíveis (Média)
+**Origem:** Enunciado do TFC (perfil de pais)
 
 **Critérios de aceitação:**
 - O encarregado consegue editar os contactos de emergência do educando
