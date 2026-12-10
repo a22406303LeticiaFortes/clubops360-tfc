@@ -10,12 +10,13 @@ Notificações e avisos para atletas, encarregados e staff.
 
 ### E6F1U1 – Como dirigente, quero que as notificações por email que ativo sejam realmente enviadas, para que não perca avisos importantes.
 
-**Origem:** Auditoria – Notificações por email ativas, mas não funcionam (Média) (causa provável: "Envio de email não configurado")
+**Origem:** Auditoria – Notificações por email ativas, mas não funcionam (Média) (causa provável: "Envio de email não configurado"); Convites aparecem como enviados, mas o email não é enviado (Média)
 
 **Critérios de aceitação:**
 - O envio de emails está configurado na plataforma
 - Os emails de notificação, convites e pedidos de adesão chegam ao destinatário
 - Se um email falhar, o erro fica registado
+- Se o email não puder ser enviado, a mensagem não diz "Convite enviado" e explica o que aconteceu
 
 ### E6F1U2 – Como encarregado, quero ser notificado quando um treino é alterado ou cancelado, para que não saiba demasiado tarde.
 
