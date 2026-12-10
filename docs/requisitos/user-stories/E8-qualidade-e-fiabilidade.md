@@ -18,7 +18,7 @@ Validação de dados, mensagens de erro, traduções, ambiente de testes e atual
 
 > A user story técnica desta feature (**E8TU2** – erros do servidor registados e mensagens claras) está em `tech-user-stories.md`.
 
-### E8F2U2 – Como utilizador, quero que a mensagem de sucesso só apareça quando a alteração foi mesmo guardada, para que saiba se o que fiz ficou registado.
+### E8F2U1 – Como utilizador, quero que a mensagem de sucesso só apareça quando a alteração foi mesmo guardada, para que saiba se o que fiz ficou registado.
 
 **Origem:** Auditoria – Mensagem de sucesso aparece mesmo quando a alteração é bloqueada (Média)
 
@@ -26,7 +26,7 @@ Validação de dados, mensagens de erro, traduções, ambiente de testes e atual
 - A mensagem de sucesso só aparece depois de confirmar que a alteração foi guardada
 - Se a alteração for bloqueada, aparece uma mensagem de erro
 
-### E8F2U3 – Como utilizador, quero que as mensagens do assistente de IA apareçam formatadas, sem asteriscos nem símbolos, para que sejam fáceis de ler.
+### E8F2U2 – Como utilizador, quero que as mensagens do assistente de IA apareçam formatadas, sem asteriscos nem símbolos, para que sejam fáceis de ler.
 
 **Origem:** Auditoria – Mensagens do Assistente IA mostram a formatação em bruto (asteriscos) (Baixa)
 
@@ -40,7 +40,7 @@ Validação de dados, mensagens de erro, traduções, ambiente de testes e atual
 
 ### E8F3U1 – Como utilizador, quero que todos os textos, estados e erros apareçam no idioma escolhido e sem nomes técnicos, para que perceba o que a plataforma me diz.
 
-**Origem:** Auditoria – Estado das reservas aparece em inglês (Baixa); Textos da área de administração em inglês (Baixa); Funções no "Aprovar pedido" aparecem com o nome técnico (Baixa); Botão de cancelar no "Aprovar pedido" tem o texto "Todos" (Baixa); Traduções incompletas na demo (Baixa) (13/10); Texto em inglês na ficha do jogador (Baixa) (13/10)
+**Origem:** Auditoria – Estado das reservas aparece em inglês (Baixa); Textos da área de administração em inglês (Baixa); Funções no "Aprovar pedido" aparecem com o nome técnico (Baixa); Botão de cancelar no "Aprovar pedido" tem o texto "Todos" (Baixa); Traduções incompletas na demo (Baixa) (13/10); Texto em inglês na ficha do jogador (Baixa) (13/10); Estados e valores aparecem em inglês nas Subscrições e em Plano & Pagamentos (Baixa); Ecrãs de faturação da plataforma não são traduzidos quando se muda de idioma (Baixa)
 
 **Critérios de aceitação:**
 - Todos os textos, estados e mensagens aparecem no idioma escolhido
@@ -59,9 +59,10 @@ Validação de dados, mensagens de erro, traduções, ambiente de testes e atual
 
 ### E8F5U1 – Como utilizador, quero que as listas e os indicadores se atualizem depois de uma alteração e ao mudar de clube, para que não precise de recarregar a página nem veja dados de outro clube.
 
-**Origem:** Auditoria – Listas não atualizam após alterações, só depois de atualizar a página (Baixa); Após mudar de clube, a página de Épocas mostra dados do clube anterior até atualizar (Média)
+**Origem:** Auditoria – Listas não atualizam após alterações, só depois de atualizar a página (Baixa); Após mudar de clube, a página de Épocas mostra dados do clube anterior até atualizar (Média); Mudança de plano só aparece depois de atualizar a página (Baixa)
 
 **Critérios de aceitação:**
 - Depois de criar, editar ou aprovar algo, a lista mostra a alteração sem recarregar a página
 - Os indicadores do Dashboard atualizam depois de mudar de papel
 - Ao mudar de clube, todas as páginas mostram logo os dados do clube novo
+- Depois de mudar o plano de um clube, o plano novo aparece logo, sem recarregar a página
