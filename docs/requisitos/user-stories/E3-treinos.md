@@ -2,7 +2,7 @@
 
 Exercícios, planos de treino, calendário, espaços e presenças.
 
-**5 features · 19 user stories**
+**5 features · 20 user stories**
 
 > Falhas marcadas com "(13/10)" foram encontradas nos testes de 13/10/2026.
 
@@ -59,11 +59,12 @@ Exercícios, planos de treino, calendário, espaços e presenças.
 
 ### E3F2U5 – Como treinador, quero que a duração dos exercícios só aceite valores positivos e que o volume do treino seja calculado sozinho, para que o tempo total esteja correto.
 
-**Origem:** Auditoria – Plano de Treino aceita duração negativa nos exercícios (Baixa); "Volume (min)" do Plano de Treino não é calculado (Baixa) (13/10)
+**Origem:** Auditoria – Plano de Treino aceita duração negativa nos exercícios (Baixa); "Volume (min)" do Plano de Treino não é calculado (Baixa) (13/10); Microciclo do Plano de Treino aceita números negativos (Baixa)
 
 **Critérios de aceitação:**
 - Não é possível guardar um exercício com duração negativa ou zero
 - O volume total do treino é a soma da duração dos exercícios e atualiza sozinho
+- O microciclo só aceita números positivos
 
 ---
 
@@ -71,11 +72,12 @@ Exercícios, planos de treino, calendário, espaços e presenças.
 
 ### E3F3U1 – Como treinador, quero que o horário de um treino se mantenha igual quando o edito, para que os jogadores não recebam a hora errada.
 
-**Origem:** Auditoria – Editar um treino altera o horário em +1 hora (Alta)
+**Origem:** Auditoria – Editar um treino altera o horário em +1 hora (Alta); Plano de Treino, importação de jogos e reservas gravam a hora sem fuso horário (+1 hora na hora de verão) (Alta)
 
 **Critérios de aceitação:**
 - Editar e guardar um treino não altera a hora, com ou sem todos os campos preenchidos
 - A hora é a mesma antes e depois da mudança de hora (verão/inverno)
+- A hora fica certa em todos os sítios onde se marcam horários (plano de treino, importação de jogos e reservas)
 
 ### E3F3U2 – Como dirigente, quero que os treinos sejam gerados mesmo que uma regra do calendário seja inválida, para que um erro não bloqueie a época inteira.
 
@@ -110,6 +112,15 @@ Exercícios, planos de treino, calendário, espaços e presenças.
 **Critérios de aceitação:**
 - O formulário "Novo Treino" tem um campo de equipa, ou vem preenchido com a equipa escolhida no menu lateral
 - O erro "Selecione um clube e equipa primeiro" deixa de aparecer quando a equipa está escolhida
+
+### E3F3U6 – Como treinador, quero ser avisado quando a hora de fim de um treino é anterior à de início, para que corrija o horário antes de guardar.
+
+**Origem:** Auditoria – Treinos, Plano de Treino e Calendário não validam a hora de fim e mostram um erro técnico (Baixa)
+
+**Critérios de aceitação:**
+- Em Novo Treino, Editar treino, Plano de Treino e Calendário, não é possível guardar com a hora de fim antes da de início
+- Aparece uma mensagem clara junto ao campo, em português (ex.: "A hora de fim tem de ser posterior à hora de início")
+- Não aparecem erros técnicos (ex.: "training end must be after start")
 
 ---
 
