@@ -1,6 +1,6 @@
 # Análise da Concorrência
 
-> Versão apresentada ao orientador na reunião de 09/11/2026 (Notion). A análise inicial de 08/10 está em [`analise-inicial.md`](analise-inicial.md).
+> Versão apresentada ao orientador na reunião de 09/11/2026 (Notion). A análise inicial de 08/10 está em [`analise-inicial.md`](analise-inicial.md). A versão final, com os dados confirmados nas fontes oficiais em novembro de 2026, está no capítulo 2 do relatório intercalar (`docs/relatorios/`); alguns dados desta versão foram corrigidos (por exemplo, o EMJOGO indica no site mais de 800 clubes e o Adjunto tem vários planos, desde 5 €/mês).
 
 ## Resumo
 
