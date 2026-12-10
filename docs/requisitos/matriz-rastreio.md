@@ -88,8 +88,8 @@ Notas:
 | 122 | "Importar Jogadores" abre com "Todas as equipas", apesar do aviso para escolher uma equipa *(22/11)* | Baixa | *(por definir)* |
 | 128 | Importação de jogadores aceita alturas impossíveis *(correções)* | Baixa | E2F1U1 |
 | 136 | Importar Jogadores não avisa quando o email já é de um jogador do clube ou de alguém que não é membro *(correções)* | Baixa | *(por definir)* |
-| 137 | Associar conta a um jogador sem conta não liga a ficha à conta, mesmo depois de o convite ser aceite *(correções)* | Média | E2F1U2 |
-| 138 | Adicionar um membro à equipa com a função jogador não cria a ficha de jogador *(correções)* | Média | E2F1U2 |
+| 137 | Associar conta a um jogador sem conta não liga a ficha à conta, mesmo depois de o convite ser aceite *(correções)* | Média | E2F1U5 |
+| 138 | Adicionar um membro à equipa com a função jogador não cria a ficha de jogador *(correções)* | Média | E2F1U5 |
 | 150 | Editar membro e Perfil não validam a data de nascimento nem os dados físicos como a ficha do jogador *(correções)* | Baixa | E2F1U1, E8TU1 |
 | 158 | Dashboard do Jogador sem equipa na época mostra cartões vazios e ignora inscrições com data de saída futura *(correções)* | Baixa | *(por definir)* |
 | 160 | Importar membros da equipa ignora sem aviso quem já saiu da equipa *(correções)* | Baixa | *(por definir)* |
