@@ -12,7 +12,7 @@ Criação e configuração do clube, épocas, escalões, equipas, papéis e entr
 
 ### E1F1U1 – Como dirigente, quero que o email, website, telefone, NIF e morada do clube sejam validados, para que os contactos do clube estejam corretos.
 
-**Origem:** Auditoria – Wizard aceita email e website inválidos (Baixa); Criação de clube aceita telefone, NIF, morada inválidos (Baixa)
+**Origem:** Auditoria – Wizard aceita email e website inválidos (Baixa); Criação de clube aceita telefone, NIF, morada inválidos (Baixa); Cor primária do clube aceita um valor inválido (Baixa)
 
 **Critérios de aceitação:**
 - Não é possível guardar um email sem formato válido (ex.: "teste@")
@@ -20,6 +20,7 @@ Criação e configuração do clube, épocas, escalões, equipas, papéis e entr
 - O NIF só aceita 9 dígitos
 - O telefone só aceita números (e o indicativo)
 - Ao rejeitar um campo, o utilizador vê qual é e porquê
+- A cor do clube só aceita um código de cor válido
 
 ### E1F1U2 – Como administrador, quero que os dados do clube sejam validados em cada passo da criação, e não só no fim, para que não tenha de voltar atrás para corrigir.
 
@@ -91,12 +92,14 @@ Criação e configuração do clube, épocas, escalões, equipas, papéis e entr
 
 ### E1F3U1 – Como dirigente, quero gerir equipas e escalões sem erros, para que possa organizar os plantéis da época.
 
-**Origem:** Auditoria – Página de Equipas não carrega (Alta); Escalão aceita ano mínimo maior que o máximo (Baixa)
+**Origem:** Auditoria – Página de Equipas não carrega (Alta); Escalão aceita ano mínimo maior que o máximo (Baixa); Outras consultas com relação ambígua entre equipas e modalidades (listas de equipas vazias e Calendário sem treinos) (Média)
 
 **Critérios de aceitação:**
 - A página de Equipas carrega a lista de equipas sem erros
 - Não é possível criar um escalão com o ano mínimo maior que o máximo
 - As equipas criadas aparecem na lista e podem ser editadas e apagadas
+- As listas de equipas (Mover Jogador, Membros da Equipa) mostram todas as equipas do clube
+- O Calendário mostra todos os treinos e jogos das equipas
 
 ### E1F3U2 – Como dirigente, quero ver os escalões ordenados por idade, para que os encontre facilmente.
 
