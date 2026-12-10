@@ -17,11 +17,17 @@
 | 11/11/2026 | Claude | Redação do Resumo, Abstract e capítulo 1 do relatório; estruturação de épicos, features e user stories com origem e critérios de aceitação | Daniel |
 | 13/11/2026 | Claude | Organização da documentação do repositório (requisitos, matriz de rastreio, auditorias, reunião e progresso) a partir do Trello e do Notion | Daniel |
 | 19/11/2026 | Claude | Apoio ao re-teste das falhas de 13/10 e ao registo no Notion; verificação da coerência entre Notion, Trello e repositório | Daniel |
-| 20/11/2026 | Claude | Apoio na estrutura da apresentação de 5 minutos. Conteúdo revisto e validado pela equipa. | Leticia |
+| 20/11/2026 | Claude | Apoio na estrutura da apresentação de 5 minutos. Conteúdo revisto e validado pela equipa. | Letícia |
 | 27/11/2026 | Claude | Apoio na redação das prompts para o Lovable, verificação de falhas duplicadas e redação das fichas das falhas corrigidas e das falhas novas | Letícia |
 | 28/11/2026 | Claude | Apoio na redação das prompts para o Lovable e das fichas das falhas no Notion; atualização do registo semanal | Letícia |
 | 29/11/2026 | Claude | Apoio na redação das prompts para o Lovable; atualização do registo semanal e do relatório de progresso da semana 8 | Letícia |
 | 30/11/2026 | Claude | Apoio na revisão do relatório intercalar: verificação de fontes e bibliografia, capítulo 7, referências a figuras e tabelas, glossário e formatação. Conteúdo revisto e validado pela equipa. | Letícia Daniel |
+| 01/12/2026 | Claude | Revisão do relatório intercalar e apoio no registo de evidências das falhas no Notion. Conteúdo revisto e validado pela equipa. | Daniel |
+| 03/12/2026 | Claude | Integração no relatório das respostas do orientador às questões enviadas | Daniel |
+| 04/12/2026 | Claude | Verificação de todas as referências bibliográficas nas fontes originais | Daniel |
+| 08/12/2026 | Claude | Guião do vídeo da 1.ª entrega e texto de apoio à apresentação. Conteúdo revisto e validado pela equipa. | Daniel |
+| 10/12/2026 | Claude | Apoio à integração do feedback do orientador no relatório (proteção de dados, metodologia assistida por IA, casos de intervenção e níveis de prioridade) e verificação da coerência entre relatório, Trello, Notion e repositório | Daniel |
+
 ## Notas
 - Os testes à plataforma foram feitos manualmente pelos alunos. A IA foi usada para orientar os testes e redigir o registo das falhas.
 - Toda a informação gerada foi revista e validada pelos alunos.
