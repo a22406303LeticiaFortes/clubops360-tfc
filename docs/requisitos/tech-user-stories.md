@@ -2,11 +2,12 @@
 
 User stories que não são vistas diretamente pelos utilizadores, mas que são necessárias para a plataforma ser segura, fiável e testável.
 
-**4 user stories técnicas**
+**5 user stories técnicas**
 
 | Código | Feature | Resumo |
 |---|---|---|
 | E7TU1 | E7F10 – Site público, demo e manual | Páginas internas do manual não públicas |
+| E7TU3 | E7F10 – Site público, demo e manual | "Últimas alterações" públicas do manual sem ferramentas internas |
 | E8TU1 | E8F1 – Validação de dados em todos os formulários e na base de dados | Validação na interface e na base de dados |
 | E8TU2 | E8F2 – Registo de erros e mensagens claras ao utilizador | Registo de erros e mensagens claras |
 | E8TU3 | E8F4 – Ambiente de testes separado (incluindo Stripe em modo de teste) | Ambiente de testes com a Stripe em modo de teste |
@@ -22,6 +23,18 @@ User stories que não são vistas diretamente pelos utilizadores, mas que são n
 **Critérios de aceitação:**
 - As páginas "Validação" e "Imagens pendentes" só abrem para administradores
 - Um visitante sem sessão que abra estes links não vê o conteúdo
+
+---
+
+### E7TU3 – Como plataforma, preciso que as "Últimas alterações" públicas do manual não anunciem ferramentas internas, para que não fique exposto o que só a equipa usa.
+
+**Feature:** E7F10 – Site público, demo e manual
+
+**Origem:** Auditoria – Novidades do manual anunciam uma ferramenta interna ao público (Baixa)
+
+**Critérios de aceitação:**
+- As "Últimas alterações" públicas não mostram entradas sobre ferramentas internas (Validação, Imagens pendentes)
+- As entradas internas só aparecem a Super Admin e Admin de Plataforma
 
 ---
 
