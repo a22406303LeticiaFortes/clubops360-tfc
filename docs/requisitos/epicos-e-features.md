@@ -36,13 +36,13 @@
 | | E7F7 – Segurança de contas (bloqueio, papéis de plataforma) | 3 |
 | | E7F8 – Auditoria | 3 |
 | | E7F9 – Suporte e tickets | 5 |
-| | E7F10 – Site público, demo e manual | 2 + 1 técnica |
+| | E7F10 – Site público, demo e manual | 2 + 2 técnicas |
 | **E8 – Qualidade e Fiabilidade da Plataforma** | E8F1 – Validação de dados em todos os formulários e na base de dados | 1 técnica |
 | | E8F2 – Registo de erros e mensagens claras ao utilizador | 2 + 1 técnica |
 | | E8F3 – Traduções completas (sem textos técnicos ou em inglês) | 1 |
 | | E8F4 – Ambiente de testes separado (incluindo Stripe em modo de teste) | 1 técnica |
 | | E8F5 – Atualização das listas sem precisar de refresh | 1 |
-| **Total** | **40 features** | **115 + 4 técnicas = 119** |
+| **Total** | **40 features** | **115 + 5 técnicas = 120** |
 
 ## Descrição dos épicos
 
