@@ -2,9 +2,9 @@
 
 Jogos, convocatórias, resultados e scouting.
 
-**4 features · 1 user story** (3 features por levantar)
+**4 features · 4 user stories** (1 feature por levantar)
 
-> A área de jogos ainda não foi testada. As features E4F2, E4F3 e E4F4 já estão identificadas, mas as user stories só vão ser levantadas depois dos testes.
+> A área de jogos ainda não foi testada por completo. As user stories de E4F1, E4F2 e E4F4 vêm de falhas detetadas durante as correções; as de E4F3 só vão ser levantadas depois dos testes.
 
 ---
 
@@ -18,11 +18,26 @@ Jogos, convocatórias, resultados e scouting.
 - O formulário "Novo Jogo" tem um campo de equipa
 - O erro "Selecione um clube e equipa" deixa de aparecer quando a equipa está escolhida no formulário
 
+### E4F1U2 – Como treinador, quero ser avisado se o local já estiver ocupado quando crio um jogo, para que não marque dois jogos no mesmo espaço.
+
+**Origem:** Auditoria – Aviso de disponibilidade do local em Novo Jogo usa a hora sem fuso horário (Baixa)
+
+**Critérios de aceitação:**
+- Ao escolher um local já ocupado à mesma hora, aparece um aviso de conflito
+- O aviso usa a mesma hora do jogo, também na hora de verão
+- Um horário livre mostra "Sem conflitos"
+
 ---
 
 ## E4F2 – Convocatórias
 
-*Por levantar – área ainda não testada.*
+### E4F2U1 – Como treinador, quero ver todos os jogadores com o nome na convocatória, mesmo os que não têm conta, para que possa convocar o plantel completo.
+
+**Origem:** Auditoria – Jogadores sem conta aparecem como "Sem nome" ou não aparecem na Convocatória, na Assiduidade e nos Membros da Equipa (Média)
+
+**Critérios de aceitação:**
+- A convocatória mostra todos os jogadores do plantel, com o nome, tenham ou não conta
+- A Assiduidade e os Membros da Equipa também mostram os jogadores sem conta, com o nome
 
 ---
 
@@ -34,4 +49,11 @@ Jogos, convocatórias, resultados e scouting.
 
 ## E4F4 – Scouting de jogadores
 
-*Por levantar – área ainda não testada.*
+### E4F4U1 – Como treinador, quero que a ficha de um alvo de scouting só aceite dados possíveis e mostre mensagens claras, para que a informação recolhida esteja correta.
+
+**Origem:** Auditoria – Altura fora do limite no Scouting dá um erro técnico em vez de uma mensagem clara (Baixa)
+
+**Critérios de aceitação:**
+- A altura e o peso só aceitam valores realistas, em metros e quilos
+- Um valor fora do limite mostra uma mensagem clara junto ao campo
+- Não aparecem erros técnicos (ex.: "numeric field overflow")
