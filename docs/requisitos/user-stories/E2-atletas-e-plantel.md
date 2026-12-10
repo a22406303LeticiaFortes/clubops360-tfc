@@ -44,6 +44,15 @@ Ficha do atleta, encarregados de educação, consentimento parental e documentos
 - O modelo tem as colunas que a importação aceita, com um exemplo preenchido
 - Se o ficheiro tiver colunas em falta, a importação indica quais são
 
+### E2F1U5 – Como dirigente, quero ligar a ficha de um jogador sem conta à conta de um membro do clube, para que a ficha não fique "Sem conta".
+
+**Origem:** Auditoria – Associar conta a um jogador sem conta não liga a ficha à conta, mesmo depois de o convite ser aceite (Média); Adicionar um membro à equipa com a função jogador não cria a ficha de jogador (Média)
+
+**Critérios de aceitação:**
+- Em "Associar conta", é possível escolher um membro que já existe no clube
+- Depois de o convite ser aceite, a ficha do jogador fica ligada à conta
+- Adicionar um membro à equipa com a função jogador cria (ou reutiliza) a ficha de jogador ligada à conta
+
 ---
 
 ## E2F2 – Encarregados de educação associados aos atletas (consulta e justificação de faltas)
