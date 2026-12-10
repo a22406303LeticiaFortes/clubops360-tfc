@@ -2,7 +2,7 @@
 
 Área de administração da plataforma: clubes, planos, subscrições, Stripe, faturas, cupões, segurança, auditoria, suporte e site público.
 
-**10 features · 32 user stories** (+ 1 técnica: E7TU1, ver `tech-user-stories.md`)
+**10 features · 33 user stories** (+ 2 técnicas: E7TU1 e E7TU3, ver `tech-user-stories.md`)
 
 > Falhas marcadas com "(13/10)" foram encontradas nos testes de 13/10/2026.
 
@@ -49,11 +49,13 @@
 
 ### E7F2U2 – Como dirigente, quero ser avisado quando atinjo os limites do meu plano e que esses limites sejam aplicados, para que saiba quando tenho de mudar de plano.
 
-**Origem:** Auditoria – Plano Free permite mais modalidades do que o limite (Alta)
+**Origem:** Auditoria – Plano Free permite mais modalidades do que o limite (Alta); Mudar de plano e enviar convites não verificam os limites do plano (Média)
 
 **Critérios de aceitação:**
 - Não é possível criar mais equipas, modalidades ou membros do que o plano permite
 - Ao atingir o limite, o dirigente vê um aviso com a opção de mudar de plano
+- Não é possível mudar para um plano com limites abaixo do que o clube já usa, ou aparece um aviso antes de confirmar
+- Os convites pendentes contam para o limite de membros
 
 ### E7F2U3 – Como administrador, quero que as funcionalidades de cada plano sejam aplicadas de facto, para que os planos pagos ofereçam mais do que o Free.
 
@@ -71,6 +73,15 @@
 - Com o ciclo "Anual" escolhido, os planos mostram o preço anual
 - O plano Free não mostra opção de ciclo
 
+### E7F2U5 – Como administrador, quero que os planos só aceitem preços e limites válidos, para que nenhum clube fique com um plano impossível.
+
+**Origem:** Auditoria – Planos aceitam preços e limites negativos (Média)
+
+**Critérios de aceitação:**
+- Os preços mensal e anual não podem ser negativos
+- Os limites de equipas, membros e modalidades têm de ser maiores que zero
+- Um valor inválido mostra uma mensagem junto ao campo e o plano não é guardado
+
 ---
 
 ## E7F3 – Subscrições
@@ -84,12 +95,11 @@
 
 ### E7F3U2 – Como dirigente, quero que a página da subscrição mostre só as ações que se aplicam ao meu plano e que funcionam, para que não me confunda.
 
-**Origem:** Auditoria – Plano Free com renovação e cancelamento (Baixa); Ferramenta interna de testes de notificações visível ao dirigente (Baixa); Botão "Confirmar" da janela de subscrição não tem efeito (Baixa)
+**Origem:** Auditoria – Plano Free com renovação e cancelamento (Baixa); Ferramenta interna de testes de notificações visível ao dirigente (Baixa)
 
 **Critérios de aceitação:**
 - O plano Free não mostra renovação nem cancelamento
 - A ferramenta interna de testes não aparece ao dirigente
-- Todos os botões da janela de subscrição têm uma ação
 
 ### E7F3U3 – Como dirigente, quero que uma subscrição cancelada mostre a data em que termina e me deixe passar para o Free, para que não fique preso num plano pago.
 
@@ -143,13 +153,14 @@
 
 ### E7F5U2 – Como administrador, quero que faturas e pagamentos só aceitem valores e datas possíveis e que o pagamento seja comparado com o total da fatura, para que as contas da plataforma estejam certas.
 
-**Origem:** Auditoria – Faturas aceitam valores e datas impossíveis (total negativo) (Alta); Pagamentos aceitam valores negativos e ficam logo "Concluídos" (Alta); Um pagamento de qualquer valor marca a fatura como totalmente paga (Alta); Valor do pagamento não é verificado contra o total da fatura (Alta)
+**Origem:** Auditoria – Faturas aceitam valores e datas impossíveis (total negativo) (Alta); Pagamentos aceitam valores negativos e ficam logo "Concluídos" (Alta); Um pagamento de qualquer valor marca a fatura como totalmente paga (Alta); Valor do pagamento não é verificado contra o total da fatura (Alta); Ecrã "Pagar fatura pendente" do clube não valida o valor nem sugere o valor em dívida (Média)
 
 **Critérios de aceitação:**
 - Não é possível criar faturas com subtotal negativo, desconto maior que o subtotal ou IVA acima de 100%
 - O fim do período e o vencimento não podem ser anteriores ao início e à emissão
 - Não é possível registar pagamentos negativos
 - Uma fatura só fica "Paga" quando os pagamentos somam o total; um pagamento a mais é recusado ou avisado
+- O ecrã "Pagar fatura pendente" sugere o valor em dívida e recusa valores acima dele
 
 ### E7F5U3 – Como administrador, quero que marcar uma fatura como paga crie o pagamento correspondente e que as faturas anuladas não contem nos totais, para que faturas e pagamentos batam certo.
 
@@ -198,12 +209,13 @@
 
 ### E7F7U1 – Como administrador, quero que um utilizador bloqueado não consiga fazer login, para que quem não deve ter acesso não veja os dados do clube.
 
-**Origem:** Auditoria – Utilizador bloqueado continua a conseguir fazer login e aceder à plataforma (Alta)
+**Origem:** Auditoria – Utilizador bloqueado continua a conseguir fazer login e aceder à plataforma (Alta); Utilizador desativado em "Utilizadores Clubes" continua a conseguir fazer login (Alta)
 
 **Critérios de aceitação:**
 - Um utilizador bloqueado não consegue fazer login
 - Ao bloquear, as sessões abertas desse utilizador terminam
 - O utilizador vê uma mensagem a dizer que a conta está bloqueada
+- Um utilizador desativado em "Utilizadores Clubes" também não consegue fazer login
 
 ### E7F7U2 – Como administrador, quero que os papéis de plataforma não fiquem duplicados, para que se saiba quem tem cada permissão.
 
@@ -237,12 +249,13 @@
 
 ### E7F8U2 – Como administrador, quero que cada ação apareça uma só vez, com um nome e detalhes legíveis, para que a auditoria seja fácil de ler.
 
-**Origem:** Auditoria – Auditoria regista a mesma ação duas vezes com nomes diferentes (Baixa); Detalhes da auditoria mostram "[object Object]" em vez da informação (Baixa)
+**Origem:** Auditoria – Auditoria regista a mesma ação duas vezes com nomes diferentes (Baixa); Detalhes da auditoria mostram "[object Object]" em vez da informação (Baixa); Históricos de auditoria do jogo, dos documentos legais e da subscrição não mostram o autor corretamente (Baixa)
 
 **Critérios de aceitação:**
 - Cada ação gera um só registo
 - Os nomes das ações estão em português e sem termos técnicos
 - A coluna Detalhes mostra a informação, e nunca "[object Object]"
+- Os históricos do jogo, dos Documentos Legais e da subscrição mostram o nome de quem fez a ação ("Sistema" nas ações automáticas e "via Assistente IA" nas do assistente)
 
 ### E7F8U3 – Como administrador, quero que as ações feitas pelo assistente de IA registem o utilizador que as pediu, para que se saiba sempre quem fez o quê.
 
@@ -316,4 +329,4 @@
 - O PDF exportado tem o texto e as imagens do manual
 - O PDF tem todas as secções, e não só uma página
 
-> A user story técnica desta feature (E7TU1 – páginas internas do manual não públicas) está em `tech-user-stories.md`.
+> As user stories técnicas desta feature (E7TU1 – páginas internas do manual não públicas; E7TU3 – "Últimas alterações" públicas do manual sem ferramentas internas) estão em `tech-user-stories.md`.
