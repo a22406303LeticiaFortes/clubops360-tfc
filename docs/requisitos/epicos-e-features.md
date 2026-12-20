@@ -17,9 +17,9 @@
 | | E3F3 – Calendário e regras de geração de treinos | 9 + 1 técnica |
 | | E3F4 – Locais, espaços e reservas | 4 + 1 técnica |
 | | E3F5 – Presenças (incluindo avisos e justificações de falta pelo encarregado) | 6 |
-| **E4 – Jogos e Competições** | E4F1 – Competições e calendário de jogos | 2 + 1 técnica |
-| | E4F2 – Convocatórias | 1 |
-| | E4F3 – Resultados e estatísticas de jogo | 1 + 1 técnica |
+| **E4 – Jogos e Competições** | E4F1 – Competições e calendário de jogos | 3 + 1 técnica |
+| | E4F2 – Convocatórias | 2 |
+| | E4F3 – Resultados e estatísticas de jogo | 2 + 1 técnica |
 | | E4F4 – Scouting de jogadores | 1 |
 | **E5 – Sócios e Finanças** | E5F1 – Sócios (uma ficha por pessoa, independente da modalidade) | 2 |
 | | E5F2 – Quotas e mensalidades por tipo de sócio e modalidade | 3 |
@@ -42,14 +42,14 @@
 | | E8F3 – Traduções completas (sem textos técnicos ou em inglês) | 1 |
 | | E8F4 – Ambiente de testes separado (incluindo Stripe em modo de teste) | 1 técnica |
 | | E8F5 – Atualização das listas sem precisar de refresh | 1 |
-| **Total** | **40 features** | **127 + 18 técnicas = 145** |
+| **Total** | **40 features** | **130 + 18 técnicas = 148** |
 
 ## Descrição dos épicos
 
 - **E1 – Estrutura do Clube:** criação e configuração do clube, épocas, escalões, equipas, papéis e entrada de novos membros.
 - **E2 – Atletas e Plantel:** ficha do atleta, encarregados de educação, consentimento parental e documentos.
 - **E3 – Treinos:** exercícios, planos de treino, calendário, espaços e presenças.
-- **E4 – Jogos e Competições:** jogos, convocatórias, resultados e scouting (área ainda por testar).
+- **E4 – Jogos e Competições:** jogos, convocatórias, resultados e scouting (jogos, convocatórias e resultados testados no caso 2 da demo; scouting ainda por testar).
 - **E5 – Sócios e Finanças:** sócios, quotas, pagamentos ao clube e receitas/despesas.
 - **E6 – Comunicação:** notificações e avisos para atletas, encarregados e staff.
 - **E7 – Gestão da Plataforma:** área de administração (clubes, planos, subscrições, Stripe, faturas, cupões, segurança, auditoria, suporte e site público).
