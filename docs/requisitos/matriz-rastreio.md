@@ -6,9 +6,9 @@ Liga cada falha da auditoria (e cada requisito de outras fontes) à user story q
 
 | | Total |
 |---|---|
-| Falhas da auditoria registadas | 161 (19 Alta · 62 Média · 80 Baixa) |
-| Falhas ligadas a user stories | 156 |
-| Melhorias propostas | 3 |
+| Falhas da auditoria registadas | 247 (20 Alta · 78 Média · 149 Baixa) |
+| Falhas ligadas a user stories | 242 |
+| Melhorias propostas | 5 |
 | Requisitos de outras fontes (enunciado, concorrência, decisões do grupo) | ver secção 2 |
 | Falhas sem user story (por definir) | 5 |
 | Falhas excluídas por decisão do grupo | 1 (ver secção 3) |
@@ -19,6 +19,7 @@ Notas:
 - *(22/11)* – falha encontrada na revisão das fichas de 22/11/2026.
 - *(por definir)* – falha ainda sem user story associada; a user story será definida pelo grupo.
 - *(correções)* – falha detetada durante as correções no Lovable (27 a 29/11/2026), registada e testada no Notion.
+- *(demo)* – falha registada durante a preparação da demo ao Belenenses (14 a 20/12/2026), ao percorrer o caso 1 ou indicada pelo Lovable durante as correções – ver `docs/auditoria/2026-12-15-belenenses-demo.md`.
 - A user story técnica **E8TU1** (validação na interface e na base de dados) cobre de forma transversal todas as falhas de validação de dados (ex.: n.º 1, 2, 11, 13, 35, 41, 48, 52, 54–57, 81, 82 e 89).
 - A descrição completa de cada falha (passos, evidências, o que devia acontecer) está no Notion ("Auditoria – Falhas") e em `docs/auditoria/`.
 
@@ -72,6 +73,12 @@ Notas:
 | 159 | Não é possível voltar a adicionar à equipa um membro que saiu, e aparece um erro técnico *(correções)* | Média | E1F3U1, E8TU2 |
 | 161 | Pesquisa de utilizador em "Adicionar Membro à Equipa" só mostra o nome, sem forma de distinguir pessoas com o mesmo nome *(correções)* | Média | *(por definir)* |
 | 162 | Pesquisa de utilizador em "Atribuir Role" só mostra o nome, sem forma de distinguir pessoas com o mesmo nome *(correções)* | Média | *(por definir)* |
+| 165 | Catálogo de modalidades não inclui o Triatlo *(demo, melhoria)* | Média | E1F1U8 |
+| 167 | Administração → Clube não lista todas as modalidades do catálogo *(demo)* | Média | E1F1U8 |
+| 171 | Escalões não podem ser editados nem apagados depois de criados *(demo)* | Média | E1F3U4 |
+| 173 | Lista de escalões em Criar Equipa aparece vazia sem mensagem *(demo)* | Baixa | E1F3U1 |
+| 201 | Calendário não mostra nenhum treino, jogo ou evento *(demo)* | Alta | E1F3U1, E8TU2 |
+| 239 | Filtro de equipa do Calendário não mostra nenhuma equipa *(demo)* | Média | E1F3U1 |
 
 ### E2 – Atletas e Plantel
 
@@ -93,6 +100,19 @@ Notas:
 | 150 | Editar membro e Perfil não validam a data de nascimento nem os dados físicos como a ficha do jogador *(correções)* | Baixa | E2F1U1, E8TU1 |
 | 158 | Dashboard do Jogador sem equipa na época mostra cartões vazios e ignora inscrições com data de saída futura *(correções)* | Baixa | *(por definir)* |
 | 160 | Importar membros da equipa ignora sem aviso quem já saiu da equipa *(correções)* | Baixa | *(por definir)* |
+| 168 | Natação, Atletismo, Hóquei em Patins e Ténis de Mesa mostram posições de futebol na ficha do jogador *(demo)* | Média | E2F1U6 |
+| 172 | Importação de jogadores aceita posições que a plataforma não reconhece, sem avisar *(demo)* | Média | E2F1U3, E2F1U4 |
+| 174 | Ficha do jogador mostra "Pé Dominante" mas a edição pede "Mão Dominante" *(demo)* | Baixa | E2F1U6 |
+| 175 | Campo de voleibol no Mapa do plantel tem balizas e marcações de andebol *(demo)* | Baixa | E2F1U6 |
+| 177 | Evolução por posição nas Estatísticas põe sempre Central em C1 e Ponta em P1 *(demo)* | Baixa | E2F1U3 |
+| 178 | Outras formas de gravar a posição do jogador não a validam *(demo)* | Média | E2F1U3 |
+| 179 | Etiquetas DC e DCD sobrepostas no mapa do plantel de Futebol *(demo)* | Baixa | E2F1U6 |
+| 180 | Ficha do jogador mostra "Posição Preferida" por escolher quando o valor gravado não está na lista *(demo)* | Baixa | E2F1U3 |
+| 184 | Perfil do Jogador (1-10) mostra 0 em todos os critérios quando a atleta não foi avaliada *(demo)* | Baixa | E2F1U7 |
+| 194 | Editar a ficha da atleta mostra 0 nos critérios do Perfil do Jogador que não foram avaliados *(demo)* | Baixa | E2F1U7 |
+| 195 | Guardar a ficha da atleta sem alterar os dados físicos muda a data da medição para o dia de hoje *(demo)* | Baixa | E2F1U1 |
+| 197 | Ficha de Membro de atleta de voleibol mostra "Pé Dominante" com o valor em inglês *(demo)* | Baixa | E2F1U6, E8F3U1 |
+| 231 | Mapa do plantel de Futsal mistura linhas de futsal com linhas de basquetebol *(demo)* | Baixa | E2F1U6 |
 
 ### E3 – Treinos
 
@@ -121,6 +141,28 @@ Notas:
 | 132 | Treinos, Plano de Treino e Calendário não validam a hora de fim e mostram um erro técnico *(correções)* | Baixa | E3F3U6 |
 | 153 | Slots de disponibilidade aceitam hora de fim anterior ou igual à hora de início *(correções)* | Baixa | E3F4U1 |
 | 154 | Novo Treino, Novo Jogo e criação rápida no Calendário deixam gravar fora da disponibilidade do espaço *(correções)* | Média | E3F4U1 |
+| 170 | Novo Local conclui sem guardar o espaço preenchido *(demo)* | Média | E3F4U4 |
+| 182 | Presenças guardadas não aparecem no Dashboard nem na ficha da atleta *(demo)* | Baixa | E3F5U1 |
+| 183 | Criar Treino de Voleibol mostra exercícios de futebol *(demo)* | Média | E3F1U2 |
+| 185 | Presença "Justificado" não permite indicar o motivo da falta *(demo)* | Média | E3F5U5 |
+| 186 | Lista de atletas nas Presenças aparece sem ordem *(demo)* | Baixa | E3F5U6 |
+| 188 | Coluna "Presenças" da lista de treinos só mostra um ícone, sem resumo *(demo)* | Baixa | E3F5U6 |
+| 191 | Formulário de Novo Exercício mostra exemplos de futebol em qualquer modalidade *(demo)* | Baixa | E3F1U2 |
+| 199 | Novo Treino mostra a data só como exemplo e o erro não indica o campo em falta *(demo)* | Baixa | E3F3U7 |
+| 202 | Biblioteca de Exercícios mostra o botão "Defaults (Futebol)" noutras modalidades *(demo)* | Baixa | E3F1U2 |
+| 205 | Janela "Criar" do Calendário abre sem a equipa escolhida e não distingue equipas com o mesmo nome *(demo)* | Baixa | E3F3U5 |
+| 207 | Plano de Treino mostra a data só como exemplo *(demo)* | Baixa | E3F3U7 |
+| 210 | Lista de treinos mostra o resumo das presenças desalinhado *(demo)* | Baixa | E3F5U6 |
+| 217 | Analítica mostra uma percentagem de presenças diferente da sessão do treino *(demo)* | Média | E3F5U1 |
+| 218 | Treino que já terminou continua com o estado "Agendado" *(demo)* | Baixa | E3F3U9 |
+| 220 | Abrir sessão → Presenças não mostra nem deixa indicar o motivo da falta justificada *(demo)* | Média | E3F5U5 |
+| 221 | Abrir sessão mostra as atletas por ordem alfabética e não pelo número da camisola *(demo)* | Baixa | E3F5U6 |
+| 233 | Novo Jogo mostra a data e a hora só como exemplo *(demo)* | Baixa | E3F3U7 |
+| 243 | Editar treino com a data vazia só avisa no canto do ecrã *(demo)* | Baixa | E3F3U7 |
+| 245 | Calendário → Criar → Evento grava um evento com o fim antes do início *(demo)* | Média | E3F3U6, E8TU1 |
+| 246 | Eventos do Calendário não podem ser editados nem apagados *(demo)* | Média | E3F3U8 |
+| 247 | Presenças de um treino abrem sem atletas quando não há equipa escolhida no topo *(demo)* | Média | E3F5U1 |
+| 251 | Atletas e Presenças do treino não mostra a atleta com conta e, ao Jogador, não mostra nenhuma atleta *(demo)* | Média | E3F5U1 |
 
 ### E4 – Jogos e Competições
 
@@ -130,6 +172,9 @@ Notas:
 | 123 | Altura fora do limite no Scouting dá um erro técnico em vez de uma mensagem clara *(correções)* | Baixa | E4F4U1 |
 | 129 | Aviso de disponibilidade do local em Novo Jogo usa a hora sem fuso horário *(correções)* | Baixa | E4F1U2 |
 | 131 | Jogadores sem conta aparecem como "Sem nome" ou não aparecem na Convocatória, na Assiduidade e nos Membros da Equipa *(correções)* | Média | E4F2U1 |
+| 214 | Analítica de Voleibol mostra golos e melhores marcadores *(demo)* | Baixa | E4F3U1 |
+| 224 | Scouting mostra "Pé preferencial" em qualquer modalidade, com opções em inglês e português *(demo)* | Baixa | E4F4U1, E2F1U6 |
+| 226 | Matriz de avaliação do Scouting mostra 0.0 nos critérios ainda não avaliados *(demo)* | Baixa | E4F4U1, E2F1U7 |
 
 ### E6 – Comunicação
 
@@ -201,6 +246,8 @@ Notas:
 | 155 | Gestão da Plataforma, Ficha de Atleta e pesquisa global continuam acessíveis a quem não tem permissão *(correções)* | Média | E7F7U3 |
 | 156 | Jogador deixou de ter acesso à sua ficha de jogador *(correções)* | Média | E7F7U3 |
 | 163 | Campo "Ordem" dos planos aceita números negativos *(correções)* | Baixa | *(por definir)* |
+| 219 | Recarregar a página muda sozinha a modalidade e a equipa escolhidas no topo *(demo)* | Média | E7F1U3 |
+| 242 | Página pública do clube só aparece em português e não tem seletor de idioma *(demo, melhoria)* | Baixa | E7F10U3 |
 
 ### E8 – Qualidade e Fiabilidade da Plataforma
 
@@ -224,6 +271,48 @@ Notas:
 | 152 | Plano & Pagamentos mostra erro da aplicação ao carregar os cartões do Stripe em modo protótipo *(correções)* | Baixa | E8TU2, E8TU3 |
 | 157 | Pedidos de Adesão mostram os papéis com o código interno, sem tradução *(correções)* | Baixa | E8F3U1 |
 | 164 | Remover papéis em massa e eliminar equipa usam a janela do browser com texto fixo em português *(correções)* | Baixa | E8F3U1, E1F4U5 |
+| 166 | Categorias dos Templates de campo aparecem sempre em português *(demo)* | Baixa | E8F3U1 |
+| 169 | Nomes das modalidades em Nova Competição aparecem sempre em português *(demo)* | Baixa | E8F3U1 |
+| 176 | Textos da janela de importação de jogadores aparecem sempre em português *(demo)* | Baixa | E8F3U1 |
+| 181 | Separador Estatísticas do Plantel aparece sempre em português *(demo)* | Baixa | E8F3U1 |
+| 187 | Janela de presenças com textos fixos em português noutros idiomas *(demo)* | Baixa | E8F3U1 |
+| 189 | Novo Treino em inglês mostra o nome da modalidade e o botão "Plano de Treino" em português *(demo)* | Baixa | E8F3U1 |
+| 190 | Dashboard com textos errados: "jogadores activos" e "1 concluídos" *(demo)* | Baixa | E8F3U1 |
+| 192 | Novo Exercício em inglês mostra o nome da modalidade em português na frase do Tipo *(demo)* | Baixa | E8F3U1 |
+| 193 | Plantel e ficha da atleta aparecem quase todos em português quando o idioma é inglês *(demo)* | Baixa | E8F3U1 |
+| 196 | Exportar o plantel para Excel ignora o idioma escolhido e mostra as datas noutro formato *(demo)* | Baixa | E8F3U1 |
+| 198 | Ficha de Membro mostra a posição em português noutros idiomas *(demo)* | Baixa | E8F3U1 |
+| 200 | Tipologias de treino da plataforma aparecem em português noutros idiomas *(demo)* | Baixa | E8F3U1 |
+| 203 | Janela do treino (Ver, Editar, Clonar) aparece em português noutros idiomas *(demo)* | Baixa | E8F3U1 |
+| 204 | Janela "Criar" do Calendário aparece em português noutros idiomas e com exemplo de futebol *(demo)* | Baixa | E8F3U1, E3F1U2 |
+| 206 | Plano de Treino aparece em português noutros idiomas e com exemplos de futebol *(demo)* | Baixa | E8F3U1, E3F1U2 |
+| 208 | Dashboard em inglês mostra a modalidade em português no subtítulo *(demo)* | Baixa | E8F3U1 |
+| 209 | Dashboard mostra "Presenças (top jogadores)" numa equipa feminina *(demo)* | Baixa | E8F3U1 |
+| 211 | Abrir sessão do treino mostra a hora com segundos *(demo)* | Baixa | E8F3U1 |
+| 212 | Campo de futebol do plantel mostra as siglas das posições em português noutros idiomas *(demo)* | Baixa | E8F3U1 |
+| 213 | Aviso "Pagamentos em modo de teste" aparece em português noutros idiomas *(demo)* | Baixa | E8F3U1 |
+| 215 | Datas e horas em inglês aparecem em formatos diferentes de ecrã para ecrã *(demo)* | Baixa | E8F3U1 |
+| 216 | Filtro de modalidade do Calendário aparece cortado em português *(demo)* | Baixa | E8F3U1 |
+| 222 | Vários textos com número usam o plural mesmo quando o número é 1 («1 sessões») *(demo)* | Baixa | E8F3U1 |
+| 223 | Tipos de exercício da plataforma aparecem em português noutros idiomas *(demo)* | Baixa | E8F3U1 |
+| 225 | Scouting usa a grafia antiga ("Clube actual", "actualizado", "Selecciona") *(demo)* | Baixa | E8F3U1 |
+| 227 | Ficha completa do atleta mostra a posição em português noutros idiomas *(demo)* | Baixa | E8F3U1 |
+| 228 | Aviso de cookies aparece sempre em português, em qualquer idioma *(demo)* | Baixa | E8F3U1 |
+| 229 | Importar Jogadores → Outro Clube mostra a posição em português noutros idiomas *(demo)* | Baixa | E8F3U1 |
+| 230 | Exportações da Administração e da Plataforma ignoram o idioma escolhido *(demo)* | Baixa | E8F3U1 |
+| 232 | Novo Jogo → Tipo mostra os tipos de jogo e a modalidade em português noutros idiomas *(demo)* | Baixa | E8F3U1 |
+| 234 | Janela "Importar Jogos por Excel" aparece sempre em português *(demo)* | Baixa | E8F3U1 |
+| 235 | Janela "Enviar" do Calendário aparece em português e não distingue equipas com o mesmo nome *(demo)* | Baixa | E8F3U1, E3F3U5 |
+| 236 | Exportar do Calendário em PDF mistura português e inglês *(demo)* | Baixa | E8F3U1 |
+| 237 | Análises aparece em português noutros idiomas e com exemplos de futebol *(demo)* | Baixa | E8F3U1, E3F1U2 |
+| 238 | Seletor de período das reservas dos Locais aparece em português noutros idiomas *(demo)* | Baixa | E8F3U1 |
+| 240 | Calendário mostra "Treino" em português nos treinos sem tipologia *(demo)* | Baixa | E8F3U1 |
+| 241 | Plano & Pagamentos do clube aparece em grande parte em português noutros idiomas *(demo)* | Baixa | E8F3U1 |
+| 244 | Abrir sessão → Resumo mostra uma mensagem técnica em inglês quando o fim é antes do início *(demo)* | Baixa | E8TU2, E3F3U6 |
+| 248 | Convocatória de um jogo mostra a posição dos jogadores em português noutros idiomas *(demo)* | Baixa | E8F3U1 |
+| 249 | Página Perfil do jogador mostra a posição e a secção RGPD em português noutros idiomas *(demo)* | Baixa | E8F3U1 |
+| 250 | Histórico da ficha completa do atleta mostra códigos técnicos em vez de texto legível *(demo)* | Baixa | E8F3U1 |
+| 252 | Importar exercícios no Plano de Treino acrescenta "(cópia)" em português em qualquer idioma *(demo)* | Baixa | E8F3U1 |
 
 ---
 
@@ -252,7 +341,7 @@ Notas:
 
 | Falha | Motivo |
 |---|---|
-| Campos de data e hora parecem preenchidos mas estão vazios (placeholder) | Decisão do grupo: falha de aspeto sem impacto no funcionamento |
+| Campos de data e hora parecem preenchidos mas estão vazios (placeholder) | Decisão do grupo: falha de aspeto sem impacto no funcionamento. Revista a 18/12/2026: no caso 1 da demo, o campo de data vazio levou a erros ao guardar, por isso os casos do Novo Treino, Plano de Treino e Novo Jogo foram registados como falhas (n.º 199, 207, 233 e 243) e ligados à E3F3U7 |
 
 ---
 
@@ -261,5 +350,5 @@ Notas:
 | Feature | Situação |
 |---|---|
 | E4F2 – Convocatórias | Área ainda não testada por completo; 1 user story (E4F2U1), a partir de uma falha detetada nas correções |
-| E4F3 – Resultados e estatísticas de jogo | Área ainda não testada; sem user stories |
+| E4F3 – Resultados e estatísticas de jogo | Área ainda não testada por completo; 1 user story (E4F3U1), a partir de uma falha detetada na preparação da demo |
 | E4F4 – Scouting de jogadores | Área ainda não testada por completo; 1 user story (E4F4U1), a partir de uma falha detetada nas correções |
