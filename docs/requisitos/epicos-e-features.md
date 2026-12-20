@@ -2,24 +2,24 @@
 
 | Épico | Feature | Nº de user stories |
 |---|---|---|
-| **E1 – Estrutura do Clube** | E1F1 – Configuração inicial do clube | 7 |
+| **E1 – Estrutura do Clube** | E1F1 – Configuração inicial do clube | 8 |
 | | E1F2 – Épocas (criar, ativar e passar de época) | 1 |
-| | E1F3 – Escalões e equipas | 3 |
+| | E1F3 – Escalões e equipas | 4 |
 | | E1F4 – Papéis dos utilizadores | 6 |
 | | E1F5 – Convites e importação de utilizadores | 4 |
 | | E1F6 – Pedidos de adesão ao clube | 7 |
-| **E2 – Atletas e Plantel** | E2F1 – Ficha do atleta e plantel | 5 |
+| **E2 – Atletas e Plantel** | E2F1 – Ficha do atleta e plantel | 7 |
 | | E2F2 – Encarregados de educação associados aos atletas (consulta e justificação de faltas) | 6 |
 | | E2F3 – Consentimento parental (menores de 16 anos) | 2 |
 | | E2F4 – Documentos do atleta (exame médico, seguro, licença da federação) com validades | 2 |
-| **E3 – Treinos** | E3F1 – Biblioteca de exercícios | 1 |
+| **E3 – Treinos** | E3F1 – Biblioteca de exercícios | 2 |
 | | E3F2 – Planos de treino reutilizáveis | 5 |
-| | E3F3 – Calendário e regras de geração de treinos | 6 |
-| | E3F4 – Locais, espaços e reservas | 3 |
-| | E3F5 – Presenças (incluindo avisos e justificações de falta pelo encarregado) | 5 |
+| | E3F3 – Calendário e regras de geração de treinos | 9 |
+| | E3F4 – Locais, espaços e reservas | 4 |
+| | E3F5 – Presenças (incluindo avisos e justificações de falta pelo encarregado) | 6 |
 | **E4 – Jogos e Competições** | E4F1 – Competições e calendário de jogos | 2 |
 | | E4F2 – Convocatórias | 1 |
-| | E4F3 – Resultados e estatísticas de jogo | por levantar |
+| | E4F3 – Resultados e estatísticas de jogo | 1 |
 | | E4F4 – Scouting de jogadores | 1 |
 | **E5 – Sócios e Finanças** | E5F1 – Sócios (uma ficha por pessoa, independente da modalidade) | 2 |
 | | E5F2 – Quotas e mensalidades por tipo de sócio e modalidade | 3 |
@@ -36,13 +36,13 @@
 | | E7F7 – Segurança de contas (bloqueio, papéis de plataforma) | 3 |
 | | E7F8 – Auditoria | 3 |
 | | E7F9 – Suporte e tickets | 5 |
-| | E7F10 – Site público, demo e manual | 2 + 2 técnicas |
+| | E7F10 – Site público, demo e manual | 3 + 2 técnicas |
 | **E8 – Qualidade e Fiabilidade da Plataforma** | E8F1 – Validação de dados em todos os formulários e na base de dados | 1 técnica |
 | | E8F2 – Registo de erros e mensagens claras ao utilizador | 2 + 1 técnica |
 | | E8F3 – Traduções completas (sem textos técnicos ou em inglês) | 1 |
 | | E8F4 – Ambiente de testes separado (incluindo Stripe em modo de teste) | 1 técnica |
 | | E8F5 – Atualização das listas sem precisar de refresh | 1 |
-| **Total** | **40 features** | **115 + 5 técnicas = 120** |
+| **Total** | **40 features** | **127 + 5 técnicas = 132** |
 
 ## Descrição dos épicos
 
