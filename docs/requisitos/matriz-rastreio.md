@@ -6,9 +6,9 @@ Liga cada falha da auditoria (e cada requisito de outras fontes) à user story q
 
 | | Total |
 |---|---|
-| Falhas da auditoria registadas | 247 (20 Alta · 78 Média · 149 Baixa) |
-| Falhas ligadas a user stories | 242 |
-| Melhorias propostas | 5 |
+| Falhas da auditoria registadas | 257 (20 Alta · 79 Média · 158 Baixa) |
+| Falhas ligadas a user stories | 252 |
+| Melhorias propostas | 6 |
 | Requisitos de outras fontes (enunciado, concorrência, decisões do grupo) | ver secção 2 |
 | Falhas sem user story (por definir) | 5 |
 | Falhas excluídas por decisão do grupo | 1 (ver secção 3) |
@@ -19,7 +19,7 @@ Notas:
 - *(22/11)* – falha encontrada na revisão das fichas de 22/11/2026.
 - *(por definir)* – falha ainda sem user story associada; a user story será definida pelo grupo.
 - *(correções)* – falha detetada durante as correções no Lovable (27 a 29/11/2026), registada e testada no Notion.
-- *(demo)* – falha registada durante a preparação da demo ao Belenenses (14 a 20/12/2026), ao percorrer o caso 1 ou indicada pelo Lovable durante as correções – ver `docs/auditoria/2026-12-15-belenenses-demo.md`.
+- *(demo)* – falha registada durante a preparação da demo ao Belenenses (14 a 20/12/2026), ao percorrer os casos 1 e 2 ou indicada pelo Lovable durante as correções – ver `docs/auditoria/2026-12-15-belenenses-demo.md`.
 - A user story técnica **E8TU1** (validação na interface e na base de dados) cobre de forma transversal todas as falhas de validação de dados (ex.: n.º 1, 2, 11, 13, 35, 41, 48, 52, 54–57, 81, 82 e 89).
 - A descrição completa de cada falha (passos, evidências, o que devia acontecer) está no Notion ("Auditoria – Falhas") e em `docs/auditoria/`.
 
@@ -175,6 +175,15 @@ Notas:
 | 214 | Analítica de Voleibol mostra golos e melhores marcadores *(demo)* | Baixa | E4F3U1 |
 | 224 | Scouting mostra "Pé preferencial" em qualquer modalidade, com opções em inglês e português *(demo)* | Baixa | E4F4U1, E2F1U6 |
 | 226 | Matriz de avaliação do Scouting mostra 0.0 nos critérios ainda não avaliados *(demo)* | Baixa | E4F4U1, E2F1U7 |
+| 253 | Resultado e classificação não seguem as regras do voleibol (sem sets, com empates e pontos de futebol) *(demo)* | Média | E4F3U2 |
+| 254 | Nova Competição abre com Época, Modalidade e Equipa por escolher, apesar de estarem escolhidas no topo *(demo)* | Baixa | E4F1U3 |
+| 255 | Nova Competição mostra um exemplo de futebol no Organizador ("AF Lisboa") *(demo)* | Baixa | E4F1U3 |
+| 256 | Tipologia do jogo não vem preenchida pela competição *(demo)* | Baixa | E4F1U3 |
+| 258 | Lista de jogos tem dois botões de editar iguais e sem explicação *(demo)* | Baixa | E4F1U3 |
+| 259 | Convocatória não tem opção para selecionar todas as atletas *(demo, melhoria)* | Baixa | E4F2U2 |
+| 261 | Jogo de voleibol mostra o separador "Onze" e o texto "defina o onze" *(demo)* | Baixa | E4F3U1 |
+| 262 | Classificação mostra a equipa como "Seniores Femininos (nós)" em vez do nome do clube *(demo)* | Baixa | E4F3U2 |
+| 263 | É possível registar o resultado de um jogo que ainda não aconteceu *(demo)* | Baixa | E4F3U2, E8TU1 |
 
 ### E6 – Comunicação
 
@@ -248,6 +257,7 @@ Notas:
 | 163 | Campo "Ordem" dos planos aceita números negativos *(correções)* | Baixa | *(por definir)* |
 | 219 | Recarregar a página muda sozinha a modalidade e a equipa escolhidas no topo *(demo)* | Média | E7F1U3 |
 | 242 | Página pública do clube só aparece em português e não tem seletor de idioma *(demo, melhoria)* | Baixa | E7F10U3 |
+| 260 | Página do jogo mostra a Auditoria com códigos técnicos, em separador e em secção *(demo)* | Baixa | E7F8U2 |
 
 ### E8 – Qualidade e Fiabilidade da Plataforma
 
@@ -313,6 +323,7 @@ Notas:
 | 249 | Página Perfil do jogador mostra a posição e a secção RGPD em português noutros idiomas *(demo)* | Baixa | E8F3U1 |
 | 250 | Histórico da ficha completa do atleta mostra códigos técnicos em vez de texto legível *(demo)* | Baixa | E8F3U1 |
 | 252 | Importar exercícios no Plano de Treino acrescenta "(cópia)" em português em qualquer idioma *(demo)* | Baixa | E8F3U1 |
+| 257 | Criar Jogo mostra "Sem slots recorrentes para Ter" *(demo)* | Baixa | E8F3U1 |
 
 ---
 
@@ -349,6 +360,6 @@ Notas:
 
 | Feature | Situação |
 |---|---|
-| E4F2 – Convocatórias | Área ainda não testada por completo; 1 user story (E4F2U1), a partir de uma falha detetada nas correções |
-| E4F3 – Resultados e estatísticas de jogo | Área ainda não testada por completo; 1 user story (E4F3U1), a partir de uma falha detetada na preparação da demo |
+| E4F2 – Convocatórias | Testada no caso 2 da demo (20/12); 2 user stories (E4F2U1 e E4F2U2) |
+| E4F3 – Resultados e estatísticas de jogo | Resultado e classificação testados no caso 2 da demo (20/12); estatísticas de jogo (Onze, Direto) ainda por testar; 2 user stories (E4F3U1 e E4F3U2) |
 | E4F4 – Scouting de jogadores | Área ainda não testada por completo; 1 user story (E4F4U1), a partir de uma falha detetada nas correções |
