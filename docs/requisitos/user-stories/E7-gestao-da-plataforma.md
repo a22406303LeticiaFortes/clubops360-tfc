@@ -250,7 +250,7 @@
 
 ### E7F8U2 – Como administrador, quero que cada ação apareça uma só vez, com um nome e detalhes legíveis, para que a auditoria seja fácil de ler.
 
-**Origem:** Auditoria – Auditoria regista a mesma ação duas vezes com nomes diferentes (Baixa); Detalhes da auditoria mostram "[object Object]" em vez da informação (Baixa); Históricos de auditoria do jogo, dos documentos legais e da subscrição não mostram o autor corretamente (Baixa)
+**Origem:** Auditoria – Auditoria regista a mesma ação duas vezes com nomes diferentes (Baixa); Detalhes da auditoria mostram "[object Object]" em vez da informação (Baixa); Históricos de auditoria do jogo, dos documentos legais e da subscrição não mostram o autor corretamente (Baixa); Página do jogo mostra a Auditoria com códigos técnicos, em separador e em secção (Baixa) (demo)
 
 **Critérios de aceitação:**
 - Cada ação gera um só registo
