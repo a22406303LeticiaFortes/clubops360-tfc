@@ -34,6 +34,6 @@ Cada user story tem:
 
 | Épicos | Features | User stories | Técnicas |
 |---|---|---|---|
-| 8 | 40 | 127 | 5 |
+| 8 | 40 | 127 | 18 |
 
 O planeamento e o estado de cada user story estão no Trello.
