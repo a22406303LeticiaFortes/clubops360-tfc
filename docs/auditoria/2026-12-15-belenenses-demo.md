@@ -1,7 +1,7 @@
 # Auditoria de falhas – 14/12 a 20/12/2026 (demo Belenenses)
 
-Falhas encontradas durante a **preparação da demo ao clube Os Belenenses** (caso 1: da atleta ao treino, em Voleibol F), no clube de demonstração "Os Belenenses" e no TFC Test Club.
-Umas foram encontradas ao percorrer o caso 1 e nos testes feitos depois de cada correção; outras foram indicadas pelo Lovable durante as correções, como ecrãs com o mesmo problema. Cada falha foi verificada no Notion, para não duplicar, antes de ser registada.
+Falhas encontradas durante a **preparação da demo ao clube Os Belenenses** (caso 1: da atleta ao treino; caso 2: do jogo à classificação; ambos em Voleibol F), no clube de demonstração "Os Belenenses" e no TFC Test Club.
+Umas foram encontradas ao percorrer os casos 1 e 2 e nos testes feitos depois de cada correção; outras foram indicadas pelo Lovable durante as correções, como ecrãs com o mesmo problema. Cada falha foi verificada no Notion, para não duplicar, antes de ser registada.
 O estado de cada falha (corrigida ou não) está em [`docs/correcoes/`](../correcoes/). A descrição completa está no Notion.
 
 ## 15/12 – criação do clube de demonstração e correções (17)
@@ -107,4 +107,22 @@ O estado de cada falha (corrigida ou não) está em [`docs/correcoes/`](../corre
 | 87 | Atletas e Presenças do treino não mostra a atleta com conta e, ao Jogador, não mostra nenhuma atleta | Dirigente, Treinador, Atleta | Bug | Média |
 | 88 | Importar exercícios no Plano de Treino acrescenta "(cópia)" em português em qualquer idioma | Dirigente, Treinador | Bug | Baixa |
 
-Duas das entradas são melhorias e não falhas: "Catálogo de modalidades não inclui o Triatlo" (n.º 1) e "Página pública do clube só aparece em português e não tem seletor de idioma" (n.º 78).
+## 20/12 – caso 2: do jogo à classificação (11)
+
+Encontradas ao percorrer o caso 2 no clube de demonstração (competição, jogo no Pavilhão, convocatória, resultado e classificação), sem créditos do Lovable para corrigir.
+
+| # | Falha | Perfil | Tipo | Gravidade |
+|---|---|---|---|---|
+| 89 | Resultado e classificação não seguem as regras do voleibol (sem sets, com empates e pontos de futebol) | Dirigente, Treinador | Bug | Média |
+| 90 | Nova Competição abre com Época, Modalidade e Equipa por escolher, apesar de estarem escolhidas no topo | Dirigente, Treinador | Usabilidade | Baixa |
+| 91 | Nova Competição mostra um exemplo de futebol no Organizador ("AF Lisboa") | Dirigente, Treinador | Usabilidade | Baixa |
+| 92 | Tipologia do jogo não vem preenchida pela competição | Dirigente, Treinador | Usabilidade | Baixa |
+| 93 | Criar Jogo mostra "Sem slots recorrentes para Ter" | Dirigente, Treinador | Usabilidade | Baixa |
+| 94 | Lista de jogos tem dois botões de editar iguais e sem explicação | Dirigente, Treinador | Usabilidade | Baixa |
+| 95 | Convocatória não tem opção para selecionar todas as atletas | Dirigente, Treinador | Melhoria | Baixa |
+| 96 | Página do jogo mostra a Auditoria com códigos técnicos, em separador e em secção | Dirigente, Treinador | Usabilidade | Baixa |
+| 97 | Jogo de voleibol mostra o separador "Onze" e o texto "defina o onze" | Dirigente, Treinador | Usabilidade | Baixa |
+| 98 | Classificação mostra a equipa como "Seniores Femininos (nós)" em vez do nome do clube | Dirigente, Treinador | Usabilidade | Baixa |
+| 99 | É possível registar o resultado de um jogo que ainda não aconteceu | Dirigente, Treinador | Bug | Baixa |
+
+Três das entradas são melhorias e não falhas: "Catálogo de modalidades não inclui o Triatlo" (n.º 1), "Página pública do clube só aparece em português e não tem seletor de idioma" (n.º 78) e "Convocatória não tem opção para selecionar todas as atletas" (n.º 95).
