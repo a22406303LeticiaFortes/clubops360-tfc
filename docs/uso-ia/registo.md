@@ -27,6 +27,13 @@
 | 04/12/2026 | Claude | Verificação de todas as referências bibliográficas nas fontes originais | Daniel |
 | 08/12/2026 | Claude | Guião do vídeo da 1.ª entrega e texto de apoio à apresentação. Conteúdo revisto e validado pela equipa. | Daniel |
 | 10/12/2026 | Claude | Apoio à integração do feedback do orientador no relatório (proteção de dados, metodologia assistida por IA, casos de intervenção e níveis de prioridade) e verificação da coerência entre relatório, Trello, Notion e repositório | Daniel |
+| 15/12/2026 | Claude | Preparação da demo ao Belenenses: organização da página no Notion, plano semanal, análise do vídeo da maquete e comparação com o protótipo, proposta de casos de A a Z; apoio na criação do clube de demonstração e no ficheiro de atletas fictícias | Letícia |
+| 15/12/2026 | Claude | Apoio na redação das prompts para o Lovable, verificação de falhas duplicadas e redação das fichas das falhas corrigidas e das falhas novas | Letícia |
+| 17/12/2026 | Claude | Apoio na redação das prompts para o Lovable e das fichas das falhas; documentação do método de correção para o grupo | Letícia |
+| 17/12/2026 | Claude | Apoio ao caso 1 da demo Belenenses (treinos e presenças) e à redação das prompts para o Lovable e das fichas das falhas | Daniel |
+| 18/12/2026 | Claude | Apoio na redação das prompts para o Lovable, verificação de falhas duplicadas e redação das fichas das falhas corrigidas e das falhas novas | Daniel |
+| 19/12/2026 | Claude | Apoio na revisão do caso 1 noutros idiomas e ecrãs e no registo das falhas novas no Notion, com evidências | Daniel |
+| 20/12/2026 | Claude | Revisão das fichas das falhas no Notion;  Conteúdo revisto e validado pela equipa. | Letícia |
 
 ## Notas
 - Os testes à plataforma foram feitos manualmente pelos alunos. A IA foi usada para orientar os testes e redigir o registo das falhas.
