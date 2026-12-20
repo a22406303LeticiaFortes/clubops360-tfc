@@ -42,7 +42,7 @@ User stories que não são vistas diretamente pelos utilizadores, mas que são n
 
 **Feature:** E8F1 – Validação de dados em todos os formulários e na base de dados
 
-**Origem:** Auditoria – falhas de validação em vários formulários (Wizard, Local, Espaço, Escalão, Ficha do jogador, Consentimento, duração negativa, disponibilidades, regras de calendário, faturas, pagamentos, cupões)
+**Origem:** Auditoria – falhas de validação em vários formulários (Wizard, Local, Espaço, Escalão, Ficha do jogador, Consentimento, duração negativa, disponibilidades, regras de calendário, faturas, pagamentos, cupões); Calendário → Criar → Evento grava um evento com o fim antes do início (Média) (demo)
 
 **Critérios de aceitação:**
 - Cada formulário valida os dados antes de enviar
@@ -55,7 +55,7 @@ User stories que não são vistas diretamente pelos utilizadores, mas que são n
 
 **Feature:** E8F2 – Registo de erros e mensagens claras ao utilizador
 
-**Origem:** Auditoria – Login na conta demo falha (Alta); Erro técnico mostrado ao utilizador (Baixa); Página de Equipas não carrega (Alta); Erro na edição de um clube diz "Não foi possível criar o clube" (Baixa)
+**Origem:** Auditoria – Login na conta demo falha (Alta); Erro técnico mostrado ao utilizador (Baixa); Página de Equipas não carrega (Alta); Erro na edição de um clube diz "Não foi possível criar o clube" (Baixa); Calendário não mostra nenhum treino, jogo ou evento (Alta) (demo); Abrir sessão → Resumo mostra uma mensagem técnica em inglês quando o fim é antes do início (Baixa) (demo)
 
 **Critérios de aceitação:**
 - Nenhum erro técnico (códigos, mensagens da base de dados) aparece ao utilizador
