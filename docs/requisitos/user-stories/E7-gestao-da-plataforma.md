@@ -2,9 +2,10 @@
 
 Área de administração da plataforma: clubes, planos, subscrições, Stripe, faturas, cupões, segurança, auditoria, suporte e site público.
 
-**10 features · 33 user stories** (+ 2 técnicas: E7TU1 e E7TU3, ver `tech-user-stories.md`)
+**10 features · 34 user stories** (+ 2 técnicas: E7TU1 e E7TU3, ver `tech-user-stories.md`)
 
 > Falhas marcadas com "(13/10)" foram encontradas nos testes de 13/10/2026.
+> Falhas marcadas com "(demo)" foram registadas na preparação da demo ao Belenenses (14 a 20/12/2026).
 
 ---
 
@@ -29,7 +30,7 @@
 
 ### E7F1U3 – Como administrador, quero entrar no meu clube depois do login e conseguir mudar de clube sempre, para que não faça alterações no clube errado.
 
-**Origem:** Auditoria – Admin volta sempre a um clube de que não é membro ao atualizar a página e o seletor de clube pode ficar bloqueado (Média)
+**Origem:** Auditoria – Admin volta sempre a um clube de que não é membro ao atualizar a página e o seletor de clube pode ficar bloqueado (Média); Recarregar a página muda sozinha a modalidade e a equipa escolhidas no topo (Média) (demo)
 
 **Critérios de aceitação:**
 - Depois do login ou de atualizar a página, o admin fica no último clube que escolheu
@@ -328,5 +329,13 @@
 **Critérios de aceitação:**
 - O PDF exportado tem o texto e as imagens do manual
 - O PDF tem todas as secções, e não só uma página
+
+### E7F10U3 – Como visitante, quero ver a página pública do clube no meu idioma, com um seletor de idioma, para que perceba a informação do clube.
+
+**Origem:** Auditoria – Página pública do clube só aparece em português e não tem seletor de idioma (Baixa, melhoria) (demo)
+
+**Critérios de aceitação:**
+- A página pública tem um seletor de idioma
+- Os textos fixos da página aparecem no idioma escolhido
 
 > As user stories técnicas desta feature (E7TU1 – páginas internas do manual não públicas; E7TU3 – "Últimas alterações" públicas do manual sem ferramentas internas) estão em `tech-user-stories.md`.
