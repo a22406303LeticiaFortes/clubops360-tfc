@@ -2,9 +2,10 @@
 
 Ficha do atleta, encarregados de educação, consentimento parental e documentos.
 
-**4 features · 15 user stories**
+**4 features · 17 user stories**
 
 > Falhas marcadas com "(13/10)" foram encontradas nos testes de 13/10/2026.
+> Falhas marcadas com "(demo)" foram registadas na preparação da demo ao Belenenses (14 a 20/12/2026).
 
 ---
 
@@ -12,7 +13,7 @@ Ficha do atleta, encarregados de educação, consentimento parental e documentos
 
 ### E2F1U1 – Como dirigente, quero que a ficha do atleta só aceite dados possíveis (altura, peso, data de nascimento), para que as estatísticas do plantel estejam corretas.
 
-**Origem:** Auditoria – Ficha do jogador aceita dados físicos e data de nascimento impossíveis (Média); Altura média apresentada com a unidade errada (Baixa); Estatísticas com idade negativa (Baixa) (13/10); Importação de jogadores aceita alturas impossíveis (Baixa)
+**Origem:** Auditoria – Ficha do jogador aceita dados físicos e data de nascimento impossíveis (Média); Altura média apresentada com a unidade errada (Baixa); Estatísticas com idade negativa (Baixa) (13/10); Importação de jogadores aceita alturas impossíveis (Baixa); Guardar a ficha da atleta sem alterar os dados físicos muda a data da medição para o dia de hoje (Baixa) (demo)
 
 **Critérios de aceitação:**
 - Não é possível guardar alturas, pesos ou idades fora de valores realistas
@@ -30,7 +31,7 @@ Ficha do atleta, encarregados de educação, consentimento parental e documentos
 
 ### E2F1U3 – Como treinador, quero que a posição do jogador seja a mesma na ficha e nas estatísticas, em todas as modalidades, para que os dados sejam coerentes.
 
-**Origem:** Auditoria – Dois campos de posição diferentes geram dados incoerentes (Média)
+**Origem:** Auditoria – Dois campos de posição diferentes geram dados incoerentes (Média); Importação de jogadores aceita posições que a plataforma não reconhece, sem avisar (Média) (demo); Evolução por posição nas Estatísticas põe sempre Central em C1 e Ponta em P1 (Baixa) (demo); Outras formas de gravar a posição do jogador não a validam (Média) (demo); Ficha do jogador mostra "Posição Preferida" por escolher quando o valor gravado não está na lista (Baixa) (demo)
 
 **Critérios de aceitação:**
 - A posição preferida aparece igual na ficha e nas estatísticas
@@ -38,7 +39,7 @@ Ficha do atleta, encarregados de educação, consentimento parental e documentos
 
 ### E2F1U4 – Como dirigente, quero descarregar um modelo de ficheiro para importar jogadores, para que a importação não falhe por o ficheiro estar no formato errado.
 
-**Origem:** Auditoria – Importação de jogadores sem modelo de ficheiro (Baixa); "Importar Jogadores" abre com "Todas as equipas", apesar do aviso para escolher uma equipa (Baixa); Importar Jogadores não avisa quando o email já é de um jogador do clube ou de alguém que não é membro (Baixa)
+**Origem:** Auditoria – Importação de jogadores sem modelo de ficheiro (Baixa); "Importar Jogadores" abre com "Todas as equipas", apesar do aviso para escolher uma equipa (Baixa); Importar Jogadores não avisa quando o email já é de um jogador do clube ou de alguém que não é membro (Baixa); Importação de jogadores aceita posições que a plataforma não reconhece, sem avisar (Média) (demo)
 
 **Critérios de aceitação:**
 - Na importação de jogadores existe um botão para descarregar o modelo (Excel/CSV)
@@ -55,6 +56,23 @@ Ficha do atleta, encarregados de educação, consentimento parental e documentos
 - Em "Associar conta", é possível escolher um membro que já existe no clube
 - Depois de o convite ser aceite, a ficha do jogador fica ligada à conta
 - Adicionar um membro à equipa com a função jogador cria (ou reutiliza) a ficha de jogador ligada à conta
+
+### E2F1U6 – Como treinador, quero que a ficha do atleta, o mapa do plantel e as estatísticas usem as posições, o campo e os dados próprios da minha modalidade, para que a plataforma sirva modalidades além do futebol.
+
+**Origem:** Auditoria – Natação, Atletismo, Hóquei em Patins e Ténis de Mesa mostram posições de futebol na ficha do jogador (Média) (demo); Ficha do jogador mostra "Pé Dominante" mas a edição pede "Mão Dominante" (Baixa) (demo); Campo de voleibol no Mapa do plantel tem balizas e marcações de andebol (Baixa) (demo); Etiquetas DC e DCD sobrepostas no mapa do plantel de Futebol (Baixa) (demo); Ficha de Membro de atleta de voleibol mostra "Pé Dominante" com o valor em inglês (Baixa) (demo); Scouting mostra "Pé preferencial" em qualquer modalidade, com opções em inglês e português (Baixa) (demo); Mapa do plantel de Futsal mistura linhas de futsal com linhas de basquetebol (Baixa) (demo)
+
+**Critérios de aceitação:**
+- Cada modalidade mostra as suas posições, ou nenhuma nas modalidades individuais
+- O mapa do plantel mostra o campo da modalidade, sem marcações de outras modalidades
+- Os campos da ficha seguem a modalidade (ex.: "Mão Dominante" no voleibol)
+
+### E2F1U7 – Como treinador, quero que os critérios ainda não avaliados apareçam como "Não avaliado", e não com 0, para que a avaliação das atletas não fique errada.
+
+**Origem:** Auditoria – Perfil do Jogador (1-10) mostra 0 em todos os critérios quando a atleta não foi avaliada (Baixa) (demo); Editar a ficha da atleta mostra 0 nos critérios do Perfil do Jogador que não foram avaliados (Baixa) (demo); Matriz de avaliação do Scouting mostra 0.0 nos critérios ainda não avaliados (Baixa) (demo)
+
+**Critérios de aceitação:**
+- Um critério sem avaliação aparece como "Não avaliado"
+- Guardar a ficha sem avaliar não grava 0 nos critérios
 
 ---
 
