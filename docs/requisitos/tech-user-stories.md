@@ -211,7 +211,7 @@ User stories que não são vistas diretamente pelos utilizadores, mas que são n
 
 **Feature:** E8F1 – Validação de dados em todos os formulários e na base de dados
 
-**Origem:** Auditoria – falhas de validação em vários formulários (Wizard, Local, Espaço, Escalão, Ficha do jogador, Consentimento, duração negativa, disponibilidades, regras de calendário, faturas, pagamentos, cupões); Calendário → Criar → Evento grava um evento com o fim antes do início (Média) (demo)
+**Origem:** Auditoria – falhas de validação em vários formulários (Wizard, Local, Espaço, Escalão, Ficha do jogador, Consentimento, duração negativa, disponibilidades, regras de calendário, faturas, pagamentos, cupões); Calendário → Criar → Evento grava um evento com o fim antes do início (Média) (demo); É possível registar o resultado de um jogo que ainda não aconteceu (Baixa) (demo)
 
 **Critérios de aceitação:**
 - Cada formulário valida os dados antes de enviar
