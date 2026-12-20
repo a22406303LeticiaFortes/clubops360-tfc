@@ -2,10 +2,11 @@
 
 Jogos, convocatórias, resultados e scouting.
 
-**4 features · 4 user stories** (1 feature por levantar)
+**4 features · 5 user stories**
 
-> A área de jogos ainda não foi testada por completo. As user stories de E4F1, E4F2 e E4F4 vêm de falhas detetadas durante as correções; as de E4F3 só vão ser levantadas depois dos testes.
+> A área de jogos ainda não foi testada por completo. As user stories de E4F1, E4F2 e E4F4 vêm de falhas detetadas durante as correções; a de E4F3 vem de uma falha registada na preparação da demo ao Belenenses; as restantes de E4F3 só vão ser levantadas depois dos testes.
 
+> Falhas marcadas com "(demo)" foram registadas na preparação da demo ao Belenenses (14 a 20/12/2026).
 ---
 
 ## E4F1 – Competições e calendário de jogos
@@ -43,7 +44,12 @@ Jogos, convocatórias, resultados e scouting.
 
 ## E4F3 – Resultados e estatísticas de jogo
 
-*Por levantar – área ainda não testada.*
+### E4F3U1 – Como treinador, quero que as estatísticas e a analítica de jogo sejam próprias da minha modalidade, para que não veja golos e marcadores no voleibol.
+
+**Origem:** Auditoria – Analítica de Voleibol mostra golos e melhores marcadores (Baixa) (demo)
+
+**Critérios de aceitação:**
+- A analítica mostra os indicadores da modalidade da equipa
 
 ---
 
@@ -51,7 +57,7 @@ Jogos, convocatórias, resultados e scouting.
 
 ### E4F4U1 – Como treinador, quero que a ficha de um alvo de scouting só aceite dados possíveis e mostre mensagens claras, para que a informação recolhida esteja correta.
 
-**Origem:** Auditoria – Altura fora do limite no Scouting dá um erro técnico em vez de uma mensagem clara (Baixa)
+**Origem:** Auditoria – Altura fora do limite no Scouting dá um erro técnico em vez de uma mensagem clara (Baixa); Scouting mostra "Pé preferencial" em qualquer modalidade, com opções em inglês e português (Baixa) (demo); Matriz de avaliação do Scouting mostra 0.0 nos critérios ainda não avaliados (Baixa) (demo)
 
 **Critérios de aceitação:**
 - A altura e o peso só aceitam valores realistas, em metros e quilos
