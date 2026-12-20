@@ -10,7 +10,8 @@
 - Método de correção comum documentado, para os dois elementos do grupo corrigirem falhas da mesma forma
 
 ## Quem fez o quê
-- Letícia e Daniel: preparação da demo ao Belenenses; criação do clube de demonstração; caso 1; correção e registo das falhas no Lovable e no Notion
+- Letícia: página do Belenenses no Notion (plano semanal, maquete vs protótipo e proposta de casos); criação do clube de demonstração "Os Belenenses" (modalidades, locais, espaços, equipa e importação das 12 atletas fictícias); correção de 7 falhas (Triatlo, posições na importação de jogadores, dois campos de posição e 4 falhas da janela Importar Jogadores); registo de 18 falhas novas; documentação do método de correção para o grupo; teste da falha "Outras consultas com relação ambígua entre equipas e modalidades"; registo semanal no GitHub
+- Daniel: caso 1 no clube de demonstração (treinos no Pavilhão Belém e presenças); correção de 31 falhas (incluindo a falha Alta do Calendário sem treinos, jogos nem eventos, os jogadores "Sem nome", o motivo das faltas justificadas e as traduções do Plantel, Treinos, Presenças e Calendário); registo de 70 falhas novas, com evidências; início da correção do Plano de Treino
 
 ## Dificuldades
 - Os créditos do Lovable acabaram a 19/12, a meio da correção do Plano de Treino, o que parou as correções até serem recarregados
