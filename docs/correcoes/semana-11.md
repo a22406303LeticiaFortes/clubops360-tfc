@@ -1,6 +1,6 @@
 # Correções no Lovable – 14/12 a 20/12/2026
 
-Semana de correções orientada pela preparação da demo ao clube Os Belenenses (caso 1: da atleta ao treino, em Voleibol F). Foi criado o clube de demonstração "Os Belenenses", com dados reais do clube e atletas fictícias, e as falhas encontradas ao percorrer o caso foram registadas e corrigidas. A partir de 17/12 os dois elementos do grupo passaram a corrigir falhas, seguindo o mesmo método.
+Semana de correções orientada pela preparação da demo ao clube Os Belenenses (caso 1: da atleta ao treino, em Voleibol F; e, a 20/12, caso 2: do jogo à classificação). Foi criado o clube de demonstração "Os Belenenses", com dados reais do clube e atletas fictícias, e as falhas encontradas ao percorrer o caso foram registadas e corrigidas. A partir de 17/12 os dois elementos do grupo passaram a corrigir falhas, seguindo o mesmo método.
 
 A ficha de cada falha no Notion tem a prompt enviada ao Lovable, a resposta do Lovable e o teste feito depois da correção. Em cada correção, o Lovable foi instruído a listar os ecrãs com o mesmo problema sem os corrigir; essas falhas foram verificadas no Notion, para não duplicar, e registadas na "Auditoria – Falhas".
 
@@ -10,8 +10,8 @@ A ficha de cada falha no Notion tem a prompt enviada ao Lovable, a resposta do L
 |---|---|
 | Falhas corrigidas | **38** (1 Alta, 6 Médias, 31 Baixas) |
 | Falhas em curso | 3 |
-| Falhas novas registadas | 88 (30 já corrigidas) |
-| Total na auditoria a 20/12 | 252 (90 resolvidas, 3 em curso, 159 por analisar) |
+| Falhas novas registadas | 99 (30 já corrigidas) |
+| Total na auditoria a 20/12 | 263 (90 resolvidas, 3 em curso, 170 por analisar) |
 
 ## Falhas corrigidas (38)
 
@@ -64,7 +64,7 @@ A ficha de cada falha no Notion tem a prompt enviada ao Lovable, a resposta do L
 | Plano de Treino mostra a data só como exemplo | Baixa |
 | Qualquer dirigente pode remover ou despromover o dirigente que criou o clube | Média |
 
-## Falhas novas registadas (88)
+## Falhas novas registadas (99)
 
 | # | Falha | Gravidade | Estado | Registada |
 |---|---|---|---|---|
@@ -156,9 +156,21 @@ A ficha de cada falha no Notion tem a prompt enviada ao Lovable, a resposta do L
 | 86 | Histórico da ficha completa do atleta mostra códigos técnicos em vez de texto legível | Baixa | Por analisar | 19/12 |
 | 87 | Atletas e Presenças do treino não mostra a atleta com conta e, ao Jogador, não mostra nenhuma atleta | Média | Por analisar | 19/12 |
 | 88 | Importar exercícios no Plano de Treino acrescenta "(cópia)" em português em qualquer idioma | Baixa | Por analisar | 20/12 |
+| 89 | Resultado e classificação não seguem as regras do voleibol (sem sets, com empates e pontos de futebol) | Média | Por analisar | 20/12 |
+| 90 | Nova Competição abre com Época, Modalidade e Equipa por escolher, apesar de estarem escolhidas no topo | Baixa | Por analisar | 20/12 |
+| 91 | Nova Competição mostra um exemplo de futebol no Organizador ("AF Lisboa") | Baixa | Por analisar | 20/12 |
+| 92 | Tipologia do jogo não vem preenchida pela competição | Baixa | Por analisar | 20/12 |
+| 93 | Criar Jogo mostra "Sem slots recorrentes para Ter" | Baixa | Por analisar | 20/12 |
+| 94 | Lista de jogos tem dois botões de editar iguais e sem explicação | Baixa | Por analisar | 20/12 |
+| 95 | Convocatória não tem opção para selecionar todas as atletas | Baixa | Por analisar | 20/12 |
+| 96 | Página do jogo mostra a Auditoria com códigos técnicos, em separador e em secção | Baixa | Por analisar | 20/12 |
+| 97 | Jogo de voleibol mostra o separador "Onze" e o texto "defina o onze" | Baixa | Por analisar | 20/12 |
+| 98 | Classificação mostra a equipa como "Seniores Femininos (nós)" em vez do nome do clube | Baixa | Por analisar | 20/12 |
+| 99 | É possível registar o resultado de um jogo que ainda não aconteceu | Baixa | Por analisar | 20/12 |
 
 ## Notas
 
+- O caso 2 (competição, jogo, convocatória, resultado e classificação) foi percorrido a 20/12 sem créditos do Lovable: as 11 falhas encontradas ficaram registadas para corrigir (n.º 89 a 99).
 - O caso 1 foi testado no preview com o clube de demonstração "Os Belenenses" (Voleibol → Seniores Femininos, 12 atletas fictícias) e com o TFC Test Club. Nenhum dado real foi alterado.
 - A falha "Outras consultas com relação ambígua entre equipas e modalidades" ficou resolvida na parte do Calendário; Mover Jogador e a ficha de membro em Roles do Clube continuam por corrigir.
 - Os créditos do Lovable acabaram a 19/12, a meio da correção do Plano de Treino.
