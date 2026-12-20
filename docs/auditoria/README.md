@@ -24,34 +24,34 @@ Nesta pasta está o resumo de cada sessão. A descrição completa de cada falha
 | 19/11/2026 | [`2026-11-19-dirigente.md`](2026-11-19-dirigente.md) | Re-teste das falhas de 13/10 antes do registo no Notion (Dirigente) | 1 | 0 | 0 | 1 |
 | 22/11/2026 | [`2026-11-22-revisao-fichas.md`](2026-11-22-revisao-fichas.md) | Revisão das fichas de todas as falhas no Notion | 3 | 0 | 0 | 3 |
 | 27–29/11/2026 | [`2026-11-27-correcoes-lovable.md`](2026-11-27-correcoes-lovable.md) | Falhas detetadas pelo Lovable durante as correções e nos testes às correções | 42 | 2 | 19 | 21 |
-| 14–20/12/2026 | [`2026-12-15-belenenses-demo.md`](2026-12-15-belenenses-demo.md) | Preparação da demo ao Belenenses (caso 1, em Voleibol F) e falhas detetadas pelo Lovable durante as correções | 86 (+2 melhorias) | 1 | 16 | 69 |
-| **Total** | | | **248** | **20** | **79** | **149** |
+| 14–20/12/2026 | [`2026-12-15-belenenses-demo.md`](2026-12-15-belenenses-demo.md) | Preparação da demo ao Belenenses (casos 1 e 2, em Voleibol F) e falhas detetadas pelo Lovable durante as correções | 96 (+3 melhorias) | 1 | 17 | 78 |
+| **Total** | | | **258** | **20** | **80** | **158** |
 
 Uma falha aparece em duas sessões (subscrição cancelada que continua a indicar renovação: 13/10 n.º 3 e 05/11 n.º 16). Sem a repetição:
 
 | | Total | Alta | Média | Baixa |
 |---|---|---|---|---|
-| **Falhas únicas** | **247** | **20** | **78** | **149** |
-| Melhorias propostas | 5 | – | – | – |
+| **Falhas únicas** | **257** | **20** | **79** | **158** |
+| Melhorias propostas | 6 | – | – | – |
 
 ### Por tipo (falhas únicas)
 
 | Bug | Usabilidade | Segurança |
 |---|---|---|
-| 111 | 123 | 13 |
+| 113 | 131 | 13 |
 
 ## Estado das correções (20/12/2026)
 
 As correções são feitas no Lovable, uma falha de cada vez (ou várias falhas pequenas do mesmo ecrã numa só correção). O detalhe de cada semana está em [`docs/correcoes/`](../correcoes/).
 
-Contagem de todos os registos do Notion (247 falhas e 5 melhorias):
+Contagem de todos os registos do Notion (257 falhas e 6 melhorias):
 
 | Estado | Total | Alta | Média | Baixa |
 |---|---|---|---|---|
 | Resolvido | **90** | 18 | 37 | 35 |
 | Em curso | 3 | 0 | 1 | 2 |
-| Por analisar | 159 | 2 | 42 | 115 |
-| **Total** | **252** | **20** | **80** | **152** |
+| Por analisar | 170 | 2 | 43 | 125 |
+| **Total** | **263** | **20** | **81** | **162** |
 
 ## Padrões encontrados
 - **Falta de validação de dados** – formulários aceitam emails, datas, valores e quantidades impossíveis (incluindo faturas e pagamentos)
@@ -64,7 +64,7 @@ Contagem de todos os registos do Notion (247 falhas e 5 melhorias):
 - **Pensada só para o futebol** – exemplos, posições, campos e estatísticas de futebol noutras modalidades (voleibol, futsal, modalidades individuais)
 
 ## Áreas não testadas
-- **Jogos, convocatórias, resultados e scouting** – por testar (features E4F2 a E4F4 por levantar)
+- **Estatísticas de jogo (Onze, Direto) e scouting** – testados só em parte. Jogos, convocatórias, resultados e classificação foram testados a 20/12, no caso 2 da demo Belenenses
 - **Templates de Landing, Agente IA de Teste, Pedidos RGPD, Verificação DNS, Conteúdos e Identidade & Email** – por decisão do grupo, por exigirem perfil técnico ou autorização
 
 ## Ligação aos requisitos
