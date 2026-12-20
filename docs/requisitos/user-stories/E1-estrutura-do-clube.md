@@ -2,9 +2,10 @@
 
 Criação e configuração do clube, épocas, escalões, equipas, papéis e entrada de novos membros.
 
-**6 features · 28 user stories**
+**6 features · 30 user stories**
 
 > Falhas marcadas com "(13/10)" foram encontradas nos testes de 13/10/2026.
+> Falhas marcadas com "(demo)" foram registadas na preparação da demo ao Belenenses (14 a 20/12/2026).
 
 ---
 
@@ -73,6 +74,15 @@ Criação e configuração do clube, épocas, escalões, equipas, papéis e entr
 - O botão gera o subdomínio a partir do nome do clube (ex.: "Clube Teste Admin" → "clube-teste-admin")
 - Se esse subdomínio já existir, é sugerida uma variante (ex.: "-2")
 
+### E1F1U8 – Como dirigente, quero escolher qualquer modalidade do catálogo da plataforma, incluindo o Triatlo, ao criar e ao editar o clube, para que o clube tenha todas as modalidades que pratica.
+
+**Origem:** Auditoria – Catálogo de modalidades não inclui o Triatlo (Média, melhoria) (demo); Administração → Clube não lista todas as modalidades do catálogo (Média) (demo)
+
+**Critérios de aceitação:**
+- O catálogo de modalidades inclui o Triatlo
+- A criação do clube e Administração → Clube mostram as mesmas modalidades
+- Os nomes das modalidades aparecem no idioma escolhido
+
 ---
 
 ## E1F2 – Épocas (criar, ativar e passar de época)
@@ -92,7 +102,7 @@ Criação e configuração do clube, épocas, escalões, equipas, papéis e entr
 
 ### E1F3U1 – Como dirigente, quero gerir equipas e escalões sem erros, para que possa organizar os plantéis da época.
 
-**Origem:** Auditoria – Página de Equipas não carrega (Alta); Escalão aceita ano mínimo maior que o máximo (Baixa); Outras consultas com relação ambígua entre equipas e modalidades (listas de equipas vazias e Calendário sem treinos) (Média)
+**Origem:** Auditoria – Página de Equipas não carrega (Alta); Escalão aceita ano mínimo maior que o máximo (Baixa); Outras consultas com relação ambígua entre equipas e modalidades (listas de equipas vazias e Calendário sem treinos) (Média); Lista de escalões em Criar Equipa aparece vazia sem mensagem (Baixa) (demo); Calendário não mostra nenhum treino, jogo ou evento (Alta) (demo); Filtro de equipa do Calendário não mostra nenhuma equipa (Média) (demo)
 
 **Critérios de aceitação:**
 - A página de Equipas carrega a lista de equipas sem erros
@@ -116,6 +126,15 @@ Criação e configuração do clube, épocas, escalões, equipas, papéis e entr
 **Critérios de aceitação:**
 - Nenhum ano de nascimento fica em dois escalões ao mesmo tempo
 - Não é possível guardar escalões sobrepostos, sejam criados pela IA ou à mão
+
+### E1F3U4 – Como dirigente, quero ver, editar e apagar os escalões do clube, para que possa corrigir um erro sem criar um escalão novo.
+
+**Origem:** Auditoria – Escalões não podem ser editados nem apagados depois de criados (Média) (demo)
+
+**Critérios de aceitação:**
+- Existe uma lista dos escalões do clube, com o nome, a modalidade e os anos de nascimento
+- É possível editar o nome, a modalidade e os anos de nascimento de um escalão
+- Só é possível apagar um escalão sem equipas associadas, com confirmação
 
 ---
 
