@@ -24,31 +24,34 @@ Nesta pasta está o resumo de cada sessão. A descrição completa de cada falha
 | 19/11/2026 | [`2026-11-19-dirigente.md`](2026-11-19-dirigente.md) | Re-teste das falhas de 13/10 antes do registo no Notion (Dirigente) | 1 | 0 | 0 | 1 |
 | 22/11/2026 | [`2026-11-22-revisao-fichas.md`](2026-11-22-revisao-fichas.md) | Revisão das fichas de todas as falhas no Notion | 3 | 0 | 0 | 3 |
 | 27–29/11/2026 | [`2026-11-27-correcoes-lovable.md`](2026-11-27-correcoes-lovable.md) | Falhas detetadas pelo Lovable durante as correções e nos testes às correções | 42 | 2 | 19 | 21 |
-| **Total** | | | **162** | **19** | **63** | **80** |
+| 14–20/12/2026 | [`2026-12-15-belenenses-demo.md`](2026-12-15-belenenses-demo.md) | Preparação da demo ao Belenenses (caso 1, em Voleibol F) e falhas detetadas pelo Lovable durante as correções | 86 (+2 melhorias) | 1 | 16 | 69 |
+| **Total** | | | **248** | **20** | **79** | **149** |
 
 Uma falha aparece em duas sessões (subscrição cancelada que continua a indicar renovação: 13/10 n.º 3 e 05/11 n.º 16). Sem a repetição:
 
 | | Total | Alta | Média | Baixa |
 |---|---|---|---|---|
-| **Falhas únicas** | **161** | **19** | **62** | **80** |
-| Melhorias propostas | 3 | – | – | – |
+| **Falhas únicas** | **247** | **20** | **78** | **149** |
+| Melhorias propostas | 5 | – | – | – |
 
 ### Por tipo (falhas únicas)
 
 | Bug | Usabilidade | Segurança |
 |---|---|---|
-| 91 | 57 | 13 |
+| 111 | 123 | 13 |
 
-## Estado das correções (29/11/2026)
+## Estado das correções (20/12/2026)
 
-As correções são feitas no Lovable, uma falha de cada vez. O detalhe de cada semana está em [`docs/correcoes/`](../correcoes/).
+As correções são feitas no Lovable, uma falha de cada vez (ou várias falhas pequenas do mesmo ecrã numa só correção). O detalhe de cada semana está em [`docs/correcoes/`](../correcoes/).
+
+Contagem de todos os registos do Notion (247 falhas e 5 melhorias):
 
 | Estado | Total | Alta | Média | Baixa |
 |---|---|---|---|---|
-| Resolvido | **52** | 17 | 31 | 4 |
-| Em curso | 1 | 0 | 1 | 0 |
-| Por analisar | 108 | 2 | 30 | 76 |
-| **Total** | **161** | **19** | **62** | **80** |
+| Resolvido | **90** | 18 | 37 | 35 |
+| Em curso | 3 | 0 | 1 | 2 |
+| Por analisar | 159 | 2 | 42 | 115 |
+| **Total** | **252** | **20** | **80** | **152** |
 
 ## Padrões encontrados
 - **Falta de validação de dados** – formulários aceitam emails, datas, valores e quantidades impossíveis (incluindo faturas e pagamentos)
@@ -57,6 +60,8 @@ As correções são feitas no Lovable, uma falha de cada vez. O detalhe de cada 
 - **Funcionalidades separadas que deviam estar ligadas** – Plano de Treino e Treino, plataforma e Stripe, faturas e pagamentos
 - **Dados que só atualizam depois de recarregar a página**
 - **Ferramentas internas visíveis ao cliente**
+- **Textos fixos em português noutros idiomas** – a plataforma tem 5 idiomas (pt, en, es, fr, de), mas muitos ecrãs e janelas não usam as traduções
+- **Pensada só para o futebol** – exemplos, posições, campos e estatísticas de futebol noutras modalidades (voleibol, futsal, modalidades individuais)
 
 ## Áreas não testadas
 - **Jogos, convocatórias, resultados e scouting** – por testar (features E4F2 a E4F4 por levantar)
